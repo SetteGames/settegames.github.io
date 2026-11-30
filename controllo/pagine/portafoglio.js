@@ -89,6 +89,38 @@ const legenda = () => h('div', { class: 'azioni', style: { gap: '14px', color: '
   ...Object.entries(QUALITA).map(([k, x]) => h('span', { style: { display: 'inline-flex', alignItems: 'center', gap: '6px' } }, pallino(k), x.parola)),
   h('span', { style: { color: 'var(--ink3)' } }, '«≈» = stima · passa sopra un numero per la fonte'));
 
+/**
+ * **Lo studio oggi** (SetteGames OS, 0153): il battito del giro del giorno e la coda di `os/`, specchiata da
+ * `os/os specchio`. Verde = oggi lo studio ha lavorato; rosso = alle 9:30 il giro non era arrivato (allarme
+ * `studio.giro_mancante`, anche nella pagina Comando); ambra = non ancora. La fonte del lavoro resta git.
+ */
+function schedaOs(os) {
+  if (!os) return null; // server più vecchio della 0153
+  const colore = os.allarme ? 'rosso' : os.oggi_battuto ? 'verde' : 'giallo';
+  const u = os.ultimo;
+  const quando = (x) => (x ? new Date(x).toLocaleTimeString('it-IT', { timeZone: 'Europe/Rome', hour: '2-digit', minute: '2-digit' }) : '—');
+  const testo = os.allarme ? os.allarme.titolo
+    : os.oggi_battuto ? `Oggi lo studio ha lavorato (${u.chi === 'mac' ? 'dal Mac' : 'dalla riserva in cloud'}, ultimo battito alle ${quando(u.ultimo_il)}).`
+      : u ? `Oggi il giro non è ancora arrivato. Ultimo battito: ${giornoCorto(u.giorno)} (${u.chi}).` : 'Nessun battito ancora: il giro del giorno non ha mai scritto qui.';
+  const c = os.coda;
+  const conta = c?.conteggi ?? {};
+  const NOMI = [['pronta', 'pronte'], ['in_corso', 'in corso'], ['aspetta_fondatore', 'aspettano Giorgio'], ['bloccata', 'bloccate'], ['morta', 'morte'], ['fatta', 'fatte']];
+  const riga = (a) => h('li', {}, h('strong', {}, a.id), ` · ${a.gioco || 'studio'} · ${a.titolo}`, a.motivo ? h('div', { style: { color: 'var(--ink3)', fontSize: '12.5px' } }, a.motivo) : null);
+  const elenco = (titolo, righe) => (righe?.length ? h('div', {},
+    h('h3', { style: { margin: '10px 0 4px', fontSize: '13.5px' } }, titolo),
+    h('ul', { style: { margin: 0, paddingLeft: '18px', display: 'grid', gap: '4px' } }, ...righe.map(riga))) : null);
+  return scheda('Lo studio oggi', h('div', {},
+    h('p', { style: { margin: 0, display: 'flex', alignItems: 'center', gap: '8px', fontWeight: 600 } },
+      h('span', { class: 'pallino', role: 'img', 'aria-label': `studio ${(SEMAFORO[colore] ?? SEMAFORO.grigio).parola}`, style: { color: (SEMAFORO[colore] ?? SEMAFORO.grigio).colore, flex: '0 0 auto' } }), testo),
+    c ? h('p', { style: { margin: '6px 0 0', color: 'var(--ink3)' } },
+      `Coda al ${giornoCorto(u?.giorno)}: ` + (NOMI.filter(([k]) => conta[k]).map(([k, n]) => `${conta[k]} ${n}`).join(' · ') || 'vuota')) : null,
+    ...(c?.segnali ?? []).map((g) => h('p', { style: { margin: '4px 0 0', color: 'var(--rosso)' } }, g)),
+    elenco('Aspettano Giorgio', c?.aspetta_fondatore),
+    elenco('Prossime', c?.prossime),
+    elenco('In corso o ferme', c?.ferme)),
+  { nota: 'SetteGames OS · specchio della coda in git (os/os stato)' });
+}
+
 export async function disegna(ctx) {
   ctx.ricordaRecente('Portafoglio');
   let p;
@@ -381,6 +413,7 @@ export async function disegna(ctx) {
     h('p', { style: { margin: '0', color: 'var(--ink3)', fontSize: '12.5px' } },
       `Somme dello studio: la stessa persona in due giochi conta due volte (nessuna identità comune, §3.2). Prodotti pubblicati e verificati su almeno una piattaforma: ${pubblicati} su ${giochi.length}.`),
     legenda(),
+    schedaOs(p.os),
 
     scheda('Dove si gioca', tabella(colonne('Piattaforma', (r, g) => cellaRilascio(g, r.k)), [...righePiattaforme], {}),
       { nota: 'stati del §17.3 · LIVE solo con la pagina pubblica verificata' }),

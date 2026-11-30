@@ -202,6 +202,17 @@ function PORTAFOGLIO_FINTO() {
   ];
   return {
     ok: true, oggi: giorno(0), ieri, fuso: 'Europe/Rome', valuta: 'EUR', giochi,
+    // 0153 (SetteGames OS): il battito di oggi e la coda specchiata (finti).
+    os: {
+      oggi_battuto: true, allarme: null,
+      ultimo: { giorno: giorno(0), chi: 'mac', primo_il: istante(180), ultimo_il: istante(40) },
+      coda: {
+        conteggi: { pronta: 22, in_corso: 1, fatta: 3, bloccata: 0, aspetta_fondatore: 2, morta: 0, scartata: 0 },
+        prossime: [{ id: 'C-10', titolo: 'Tressette su App Store: chiudere la QA', gioco: 'tressette', reparto: 'qualita', stato: 'pronta', priorita: 90 }],
+        aspetta_fondatore: [{ id: 'OS-1', titolo: 'Watchdog installato sul Mac', gioco: 'studio', reparto: 'os', stato: 'aspetta_fondatore', priorita: 96, motivo: 'sh os/installa-watchdog.sh (30 secondi)' }],
+        ferme: [], segnali: [], commit: 'finto',
+      },
+    },
     studio: { uap_giorno: v(6, 'stimato', 'somma senza deduplica'), uap_7: v(39, 'stimato'), uap_30: v(131, 'stimato'), uap_cumulativi: v(513, 'stimato'), uap_nuovi_30: v(128, 'stimato'), entrate_lorde_30: v(0, 'stimato', '1 giochi senza il dato') },
     raccolta: { in_coda: 0, ultima: istante(300) },
     // 31 ott 2026: Search Console delle pagine /games/* (finta), giorni del Pacifico.
