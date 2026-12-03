@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Torneo di briscola: locandina, regolamento e tabellone</title>
+<meta name="description" content="Organizzi un torneo di briscola? Locandina da stampare, regolamento pronto e tabellone da compilare col telefono e mandare su WhatsApp. Gratis, senza iscriversi.">
+<link rel="canonical" href="https://settegames.com/briscola/torneo/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="SetteGames">
+<meta property="og:title" content="Torneo di briscola">
+<meta property="og:description" content="Il tabellone, il regolamento e la locandina.">
+<meta property="og:url" content="https://settegames.com/briscola/torneo/">
+<meta property="og:image" content="https://settegames.com/briscola/torneo/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Chi apre il link di un tabellone (#t=…) o il quadratino della locandina (#allenati) vede solo quello. -->
+<script>(function(h){var c=document.documentElement.classList;if(h.indexOf('#t=')===0)c.add('ospite');else if(h==='#allenati')c.add('allenati')})(location.hash)</script>
+<!--sg:testa-->
+<link rel="stylesheet" href="/pop.css">
+<link rel="icon" type="image/svg+xml" href="/img/sette-piccolo.svg">
+<!--/sg:testa-->
+<link rel="stylesheet" href="../../stile.css">
+<link rel="stylesheet" href="/settebello/guide.css">
+<link rel="stylesheet" href="../briscola.css">
+<link rel="stylesheet" href="torneo.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SetteGames", "item": "https://settegames.com/"}, {"@type": "ListItem", "position": 2, "name": "Briscola Online", "item": "https://settegames.com/briscola/"}, {"@type": "ListItem", "position": 3, "name": "Torneo di briscola", "item": "https://settegames.com/briscola/torneo/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quante coppie servono per un torneo di briscola?", "acceptedAnswer": {"@type": "Answer", "text": "Da 2 a 32. Con 8 o 16 il tabellone viene pieno, ma funziona con qualunque numero."}}, {"@type": "Question", "name": "E se siamo dispari?", "acceptedAnswer": {"@type": "Answer", "text": "Qualcuno riposa al primo turno ed entra al secondo. Chi riposa lo decide il sorteggio."}}, {"@type": "Question", "name": "Quanti mazzi e quanti tavoli servono?", "acceptedAnswer": {"@type": "Answer", "text": "Un mazzo da 40 e un tavolo per ogni partita del primo turno. Con 8 coppie: 4 tavoli e 4 mazzi."}}, {"@type": "Question", "name": "Quanto dura un torneo di briscola?", "acceptedAnswer": {"@type": "Answer", "text": "Conta circa mezz'ora a turno. Con 8 coppie i turni sono 3: un'ora e mezza. Con 16 sono 4: due ore."}}, {"@type": "Question", "name": "Servono permessi?", "acceptedAnswer": {"@type": "Answer", "text": "Se chiedi una quota o metti dei premi, senti prima il Comune o la tua associazione."}}, {"@type": "Question", "name": "Dove finiscono i nomi che scrivo?", "acceptedAnswer": {"@type": "Answer", "text": "Restano nel tuo telefono e nel link che mandi tu. A noi non arriva niente."}}]}</script>
+<script type="module" src="torneo.js"></script>
+</head>
+<body class="pagina torneo">
+<!--sg:testata-->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sette" viewBox="0 0 100 100"><path d="M9.52 6.00 L90.48 6.00 L54.58 94.00 L14.45 94.00 L35.57 44.02 L9.52 44.02 Z" fill="#EBFF55"/><path d="M18.52 15.00 L77.09 15.00 L48.53 85.00 L28.02 85.00 L49.14 35.02 L18.52 35.02 Z M23.12 19.60 L70.24 19.60 L45.44 80.40 L34.96 80.40 L56.08 30.42 L23.12 30.42 Z" fill="#131313" fill-rule="evenodd"/></symbol>
+  <symbol id="freccia" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="gioca" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="giu" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="testata">
+  <div class="dentro">
+    <a class="marchio" href="/it/" aria-label="SetteGames, la home">
+      <svg aria-hidden="true"><use href="#sette"/></svg>
+      <span class="parola">Sette<b>Games</b></span>
+    </a>
+    <button class="apri-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Sezioni">
+      <div class="voce-giochi">
+        <button class="apri-giochi" type="button" aria-expanded="false" aria-controls="sottomenu-giochi">Giochi <svg aria-hidden="true"><use href="#giu"/></svg></button>
+        <ul class="sottomenu" id="sottomenu-giochi" hidden>
+          <li><a href="/settebello/"><img src="/img/settebello-icona.webp" alt="" width="40" height="40"><span><b>Settebello</b><small>Scopa e Scopone · Android</small></span></a></li>
+          <li><a href="/briscola/"><img src="/img/briscola-icona.webp" alt="" width="40" height="40"><span><b>Briscola Online</b><small>Briscola · Android</small></span></a></li>
+          <li><a href="/tressette/"><img src="/img/tressette-icona.webp" alt="" width="40" height="40"><span><b>Tresette Online</b><small>Tresette e Traversone · Android</small></span></a></li>
+          <li><a href="/lastsheep/"><img src="/img/lastsheep-icona.webp" alt="" width="40" height="40"><span><b>Last Sheep Royale</b><small>Battle royale · Android</small></span></a></li>
+          <li><a href="/snake/"><img src="/img/snake-icona.webp" alt="" width="40" height="40"><span><b>Snake 100 Battle Royale</b><small>Battle royale · Android</small></span></a></li>
+          <li><a href="/games/"><span class="icona-mini" aria-hidden="true"><svg><use href="#gioca"/></svg></span><span><b>Minigiochi</b><small>Nel browser</small></span></a></li>
+          <li class="tutti"><a href="/it/#catalogo">Tutti i giochi <svg aria-hidden="true"><use href="#freccia"/></svg></a></li>
+        </ul>
+      </div>
+      <a href="/it/#chi-siamo">Chi siamo</a>
+      <a class="tasto primario piccolo" href="/it/#giochi">Scopri i giochi</a>
+    </nav>
+  </div>
+</header>
+<!--/sg:testata-->
+
+<main>
+
+  <p class="briciole"><a href="/it/">SetteGames</a> <a href="../">Briscola</a></p>
+
+  <header class="cappello kit">
+    <h1>Il tuo torneo di briscola, pronto in tre passi</h1>
+    <p>Al bar, in parrocchia, al circolo. È gratis e non devi iscriverti.</p>
+    <ol class="passi">
+      <li><a href="#locandina"><img src="img/passo-locandina.webp" alt="" width="300" height="424"><span><b>1</b> Appendi la locandina</span></a></li>
+      <li><a href="#regolamento"><img src="img/passo-regolamento.webp" alt="" width="300" height="424"><span><b>2</b> Stampa il regolamento</span></a></li>
+      <li><a href="#tabellone"><img src="img/passo-tabellone.webp" alt="" width="300" height="424"><span><b>3</b> Segna chi vince</span></a></li>
+    </ol>
+  </header>
+
+  <header class="cappello per-ospite">
+    <h1 id="ospite-titolo">Torneo di briscola</h1>
+    <p id="ospite-quando"></p>
+  </header>
+
+  <header class="cappello per-allenati">
+    <h1>Allenati per il torneo</h1>
+    <p>Briscola Online è gratis. Giochi contro il computer, anche senza rete, quante volte vuoi.</p>
+  </header>
+
+  <section id="locandina" class="kit">
+    <h2><span class="num">1</span> La locandina</h2>
+    <p>Scrivi quello che sai. Il resto lo aggiungi a penna.</p>
+    <div class="banco">
+      <form id="dati" autocomplete="off">
+        <fieldset class="scelta"><legend>Come si gioca</legend>
+          <label><input type="radio" name="formato" value="coppie" checked><span>A coppie</span></label>
+          <label><input type="radio" name="formato" value="soli"><span>Uno contro uno</span></label>
+        </fieldset>
+        <label class="campo">Dove<input name="dove" maxlength="60" placeholder="Bar Centrale, Via Roma 3"></label>
+        <div class="coppia">
+          <label class="campo">Giorno<input type="date" name="giorno"></label>
+          <label class="campo">Ora<input type="time" name="ora"></label>
+        </div>
+        <label class="campo">Iscrizione<input name="quota" maxlength="40" placeholder="10 € a coppia"></label>
+        <label class="campo">Cosa si vince<input name="premio" maxlength="60" placeholder="Un prosciutto"></label>
+        <label class="campo">Per iscriversi<input name="info" maxlength="60" placeholder="Al banco, o Gino 333 123 4567"></label>
+        <fieldset class="scelta tinte"><legend>Colore</legend>
+          <label><input type="radio" name="tinta" value="rossa" checked><span>Rossa</span></label>
+          <label><input type="radio" name="tinta" value="verde"><span>Verde</span></label>
+          <label><input type="radio" name="tinta" value="chiara"><span>Bianca, usa poco inchiostro</span></label>
+        </fieldset>
+      </form>
+      <div class="foglio-vivo">
+        <canvas id="tela" width="210" height="297" role="img" aria-label="La tua locandina"></canvas>
+        <p class="tasti">
+          <button class="tasto" type="button" id="stampa-locandina">Stampa la locandina</button>
+          <button class="tasto piano" type="button" id="manda-locandina">Mandala su WhatsApp</button>
+        </p>
+      </div>
+    </div>
+    <p class="avviso" id="avviso-locandina" role="status"></p>
+  </section>
+
+  <section id="regolamento" class="per-tutti">
+    <h2><span class="num kit">2</span> Il regolamento</h2>
+    <div id="foglio-regole">
+      <ol class="regole">
+        <li><b>Il torneo.</b> Le partite si tirano a sorte. Chi vince due partite su tre passa il turno. Chi perde esce.</li>
+        <li><b>Le carte.</b> Mazzo da 40, tre carte a testa. Si gira una carta: il suo seme è la briscola.</li>
+        <li class="solo-coppie"><b>Le coppie.</b> I compagni si siedono di fronte. I punti delle loro prese si sommano.</li>
+        <li><b>Chi comincia.</b> Apre chi siede dopo il mazziere. Alla partita dopo, le carte le dà il giocatore seguente.</li>
+        <li><b>Cosa si gioca.</b> Quello che vuoi. Non devi rispondere al seme.</li>
+        <li><b>Chi prende.</b> La briscola più alta. Se non ce ne sono, la carta più alta del seme uscito per primo.</li>
+        <li><b>Si pesca.</b> Chi prende pesca per primo, poi gli altri a giro. Chi prende gioca anche per primo.</li>
+        <li><b>Chi vince.</b> I punti sono 120: ne servono 61. Se finisce 60 a 60, quella partita si rigioca.</li>
+        <li><b>Al tavolo.</b> Carta giocata non si riprende. <span class="solo-coppie">Segni fra compagni: si decide prima, e vale per tutti.</span> Sui dubbi decide chi organizza.</li>
+      </ol>
+      <div class="valori">
+        <h3>Dalla più forte alla più debole</h3>
+        <div class="fila"><figure><span data-carta="coppe-1" data-larghezza="54"></span><figcaption>Asso<b>11</b></figcaption></figure><figure><span data-carta="coppe-3" data-larghezza="54"></span><figcaption>Tre<b>10</b></figcaption></figure><figure><span data-carta="coppe-10" data-larghezza="54"></span><figcaption>Re<b>4</b></figcaption></figure><figure><span data-carta="coppe-9" data-larghezza="54"></span><figcaption>Cavallo<b>3</b></figcaption></figure><figure><span data-carta="coppe-8" data-larghezza="54"></span><figcaption>Fante<b>2</b></figcaption></figure></div>
+        <p>Poi 7, 6, 5, 4 e 2: non valgono punti.</p>
+      </div>
+    </div>
+    <p class="tasti kit"><button class="tasto" type="button" id="stampa-regole">Stampa il regolamento</button></p>
+    <p class="kit">Mai giocato? <a href="../regole/">Come si gioca a briscola</a>, con gli esempi.</p>
+  </section>
+
+  <section id="tabellone" class="per-tutti">
+    <h2 class="kit"><span class="num">3</span> Il tabellone</h2>
+    <div id="iscritti" class="kit">
+      <p>Scrivi chi gioca. Al sorteggio pensa il telefono.</p>
+      <form id="aggiungi" autocomplete="off">
+        <label class="campo"><span id="etichetta-nome">Una coppia</span><input id="nome" maxlength="32" enterkeyhint="done" placeholder="Anna e Gino"></label>
+        <button class="tasto piano" type="submit">Aggiungi</button>
+      </form>
+      <p class="avviso" id="avviso-nomi" role="status"></p>
+      <ol id="nomi"></ol>
+      <p class="tasti"><button class="tasto" type="button" id="sorteggia" disabled>Fai il sorteggio</button></p>
+    </div>
+    <div id="gara" hidden>
+      <p id="stato" role="status"></p>
+      <div id="turni" role="group" aria-label="I turni"></div>
+      <div id="albero"></div>
+      <p class="avviso" id="avviso-gara" role="status"></p>
+      <p class="tasti kit">
+        <a class="tasto" id="whatsapp" target="_blank" rel="noopener">Manda il tabellone su WhatsApp</a>
+        <button class="tasto piano" type="button" id="copia">Copia il link</button>
+        <button class="tasto piano" type="button" id="stampa-tabellone">Stampa</button>
+      </p>
+      <p class="tasti piccoli kit">
+        <button class="link" type="button" id="correggi">Correggi un nome</button>
+        <button class="link" type="button" id="rifai">Rifai il sorteggio</button>
+      </p>
+      <p class="per-ospite tasti piccoli"><button class="link" type="button" id="continua">Organizzi tu? Segna i risultati da qui</button></p>
+    </div>
+    <p id="link-rotto" hidden>Questo link è arrivato a metà. Chiedi a chi organizza di mandarlo di nuovo.</p>
+  </section>
+
+  <aside class="gioca" id="scarica">
+    <img src="/img/briscola-icona.webp" alt="" width="72" height="72">
+    <div>
+      <h2>Allenati con Briscola Online</h2>
+      <p>A coppie o uno contro uno. Gratis, anche senza rete.</p>
+    </div>
+    <p class="negozi">
+      <a class="badge-store" href="https://play.google.com/store/apps/details?id=it.settebello.briscola&amp;referrer=utm_source%3Dsito%26utm_campaign%3Dtorneo" rel="noopener" aria-label="Disponibile su Google Play" data-evento="store_outbound_click" data-gioco="briscola" data-store="google_play"><img src="/img/store/google-play-it.png" alt="Disponibile su Google Play" width="187" height="72"></a>
+      <a class="badge-store" data-ios="briscola" hidden href="https://apps.apple.com/app/id6824986710?ct=torneo" rel="noopener" aria-label="Scarica su App Store" data-evento="store_outbound_click" data-gioco="briscola" data-store="app_store"><img src="/img/store/app-store-it.svg" alt="Scarica su App Store" width="164" height="55"></a>
+    </p>
+  </aside>
+
+  <p class="per-ospite per-allenati porta-kit"><a href="/briscola/torneo/">Vuoi fare un torneo anche tu? Qui trovi locandina, regolamento e tabellone</a></p>
+
+  <section class="kit">
+    <h2>Le domande di chi organizza</h2>
+    <h3>Quante coppie servono per un torneo di briscola?</h3><p>Da 2 a 32. Con 8 o 16 il tabellone viene pieno, ma funziona con qualunque numero.</p><h3>E se siamo dispari?</h3><p>Qualcuno riposa al primo turno ed entra al secondo. Chi riposa lo decide il sorteggio.</p><h3>Quanti mazzi e quanti tavoli servono?</h3><p>Un mazzo da 40 e un tavolo per ogni partita del primo turno. Con 8 coppie: 4 tavoli e 4 mazzi.</p><h3>Quanto dura un torneo di briscola?</h3><p>Conta circa mezz'ora a turno. Con 8 coppie i turni sono 3: un'ora e mezza. Con 16 sono 4: due ore.</p><h3>Servono permessi?</h3><p>Se chiedi una quota o metti dei premi, senti prima il Comune o la tua associazione.</p><h3>Dove finiscono i nomi che scrivo?</h3><p>Restano nel tuo telefono e nel link che mandi tu. A noi non arriva niente.</p>
+  </section>
+
+  <section class="kit">
+    <h2>Le guide alla briscola</h2>
+    <div class="altre">
+    <a href="../regole/">Come si gioca a Briscola<span>Le regole, dalla briscola girata al 61.</span></a>
+    <a href="../punteggio/">Punti e carichi<span>Quanto vale ogni carta, chi vince, il pari.</span></a>
+    <a href="../chiamata/">Briscola chiamata e a 4<span>L'asta, il compagno segreto, le coppie.</span></a>
+    <a href="../strategie/">Come vincere a Briscola<span>Quando caricare, quando strozzare.</span></a>
+    </div>
+  </section>
+
+</main>
+
+<!--sg:piede-->
+<footer class="piede">
+  <div class="dentro">
+    <div>
+      <a class="marchio" href="/it/" aria-label="SetteGames, la home">
+        <svg aria-hidden="true"><use href="#sette"/></svg>
+        <span class="parola">Sette<b>Games</b></span>
+      </a>
+      <p class="firma">PLAY DIFFERENT<span>.</span></p>
+      <!-- Sede, registro delle imprese e REA (art. 2250 c.c.): non si tolgono. -->
+      <p>SetteGames è un marchio di <strong>PK - PROJECT KEY S.R.L.</strong></p>
+      <p>Via Città della Pieve 76 — 00191 Roma (RM), Italia</p>
+      <p>P. IVA e C.F. 15538561000 · Registro delle imprese di Roma, REA 1597981</p>
+      <p><a href="mailto:supporto@settegames.com">supporto@settegames.com</a></p>
+    </div>
+    <nav aria-label="Documenti">
+      <a href="/settebello/privacy.html">Privacy</a>
+      <a href="/settebello/termini.html">Termini</a>
+      <a href="/games/privacy.html">Privacy dei minigiochi</a>
+      <a href="/lastsheep/privacy.html">Privacy di Last Sheep</a>
+      <a href="/settebello/elimina-account.html">Elimina l'account</a>
+    </nav>
+  </div>
+</footer>
+<script src="/sito.js" defer></script>
+<!--/sg:piede-->
+<div id="foglio" aria-hidden="true"></div>
+</body>
+</html>

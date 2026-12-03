@@ -1,0 +1,227 @@
+/*
+  IL KIT DEL TORNEO (4 dicembre 2026)
+  ===================================
+  Sopra `/pop.css`, `/stile.css`, `/settebello/guide.css` e `briscola.css`.
+  La usa anche chi ha più di cinquant'anni, al bar, col telefono in mano:
+  testo da 18px in su, tasti alti almeno 56, una cosa alla volta.
+*/
+@font-face { font-family: "Lilita One"; src: url("/font/LilitaOne-Regular.ttf") format("truetype"); font-display: swap; }
+:root { --rosso-t: #c3271b; --panna: #fff6e0; --bruno: #2b0f0a; --verde-t: #0f5a3c; }
+
+/* --- chi vede cosa --- */
+.per-ospite, .per-allenati { display: none !important; }
+.ospite .kit, .allenati .kit, .allenati .per-tutti { display: none !important; }
+.ospite .per-ospite, .allenati .per-allenati { display: revert !important; }
+.ospite .cappello.per-ospite, .allenati .cappello.per-allenati { display: flow-root !important; }
+body[data-formato="soli"] .solo-coppie { display: none; }
+
+body.torneo main p, body.torneo main li { font-size: 1.125rem; line-height: 1.5; }
+body.torneo main section { scroll-margin-top: 84px; }
+body.torneo h2 { font-size: clamp(1.75rem, 4vw, 2.25rem); display: flex; align-items: center; gap: 14px; }
+.num {
+  flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%;
+  background: var(--rosso-t); color: var(--panna); font: 400 1.75rem/1 "Lilita One", var(--font);
+}
+
+/* --- i tre passi: i tre fogli che si portano a casa --- */
+.cappello.kit h1 { max-width: 17ch; }
+body.torneo .passi { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 3vw, 32px); }
+body.torneo .passi li { margin: 0; }
+.cappello .passi a[href] { display: block; text-decoration: none !important; color: var(--bianco); font-weight: 700; line-height: 1.25; font-size: clamp(0.9375rem, 2.6vw, 1.25rem); }
+.passi img { width: 100%; height: auto; border-radius: 4px; margin-bottom: 14px; transition: transform var(--normale) var(--entra); background: var(--panna); }
+.passi li:nth-child(1) img { transform: rotate(-2.5deg); }
+.passi li:nth-child(2) img { transform: rotate(1.2deg); }
+.passi li:nth-child(3) img { transform: rotate(-1deg); }
+.passi b { display: block; color: var(--lime); font: 400 1.75em/1.1 "Lilita One", var(--font); }
+@media (hover: hover) { .passi a:hover img { transform: rotate(0) translateY(-6px); } }
+body.pagina main .tasto.ripresa { margin-top: 22px; min-height: 60px; font-size: 1.125rem; }
+
+/* --- campi e tasti grandi --- */
+.campo { display: block; font-weight: 700; font-size: 1.125rem; color: var(--ink); }
+body.torneo input:not([type="radio"]) {
+  display: block; width: 100%; min-width: 0; min-height: 56px; margin-top: 6px; padding: 8px 16px; font: 500 1.125rem/1.3 var(--font); color: var(--ink);
+  background: #fff; border: 2px solid #8b8b82; border-radius: 12px; appearance: none; -webkit-appearance: none; text-align: left;
+}
+body.torneo input[type="date"], body.torneo input[type="time"] { display: flex; align-items: center; height: 56px; line-height: 36px; }
+body.torneo input::placeholder { color: #74746b; font-weight: 400; }
+body.torneo input:focus-visible { outline: 3px solid var(--magenta); outline-offset: 1px; border-color: var(--ink); }
+.coppia { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 12px; }
+.coppia .campo { min-width: 0; }
+body.torneo .coppia input { padding: 8px 12px; }
+@media (max-width: 479px) { .coppia { grid-template-columns: minmax(0, 1fr); gap: 18px; } .scelta span { padding: 6px 12px !important; } }
+body.torneo main .tasti { margin: 22px 0 8px; }
+body.torneo main .tasti.piccoli { margin-top: 6px; }
+body.pagina.torneo main .tasto { min-height: 60px; font-size: 1.125rem; padding: 10px 26px; border-radius: 16px; white-space: normal; text-align: center; line-height: 1.2; }
+.scelta { min-width: 0; border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.scelta legend { font-weight: 700; font-size: 1.125rem; color: var(--ink); padding: 0; margin-bottom: 6px; }
+.scelta label { position: relative; cursor: pointer; }
+.scelta input { position: absolute; opacity: 0; inset: 0; }
+.scelta span { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 6px 18px; border: 2px solid #8b8b82; border-radius: 12px; font-weight: 600; font-size: 1.0625rem; color: var(--ink); background: #fff; }
+.scelta input:checked + span { border-color: var(--ink); background: var(--ink); color: #fff; }
+.scelta input:focus-visible + span { outline: 3px solid var(--magenta); outline-offset: 2px; }
+.tinte span::before { content: ""; width: 20px; height: 20px; border-radius: 50%; background: var(--rosso-t); border: 2px solid #fff; box-shadow: 0 0 0 1px #8b8b82; }
+.tinte label:nth-of-type(2) span::before { background: var(--verde-t); }
+.tinte label:nth-of-type(3) span::before { background: #fff; }
+body.torneo main .avviso { font-weight: 600; color: var(--ink); margin: 10px 0 0; }
+.avviso:empty { display: none; }
+.link { border: 0; background: none; padding: 12px 4px; min-height: 48px; font: 600 1.0625rem/1.3 var(--font); color: var(--ink); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; text-align: left; }
+.tasti.piccoli { gap: 4px 24px; }
+
+/* --- la locandina --- */
+.banco { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; margin: 20px 0 12px; }
+#dati { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-content: start; min-width: 0; }
+#tela { display: block; width: 100%; height: auto; aspect-ratio: 210 / 297; background: var(--rosso-t); box-shadow: 0 1px 0 rgba(19,19,19,.2), 0 16px 34px rgba(19,19,19,.2); }
+.foglio-vivo .tasti { margin-top: 20px; }
+.foglio-vivo .tasto { flex: 1 1 100%; }
+@media (min-width: 780px) {
+  .banco { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 36px; }
+  .foglio-vivo { position: sticky; top: 96px; align-self: start; }
+}
+
+/* --- il regolamento --- */
+body.torneo .regole { padding: 0; margin: 18px 0; list-style: none; counter-reset: r; }
+body.torneo .regole li { counter-increment: r; display: block; position: relative; padding: 0 0 0 44px; margin-bottom: 16px; max-width: 62ch; }
+.regole li::before { content: counter(r); position: absolute; left: 0; top: -0.05em; font: 400 1.625rem/1.2 "Lilita One", var(--font); color: var(--rosso-t); }
+body[data-formato="soli"] .regole li.solo-coppie { display: none !important; }
+.valori figcaption { color: var(--ink) !important; font-size: 1rem !important; }
+.valori figcaption b { display: block; font: 400 1.5rem/1.1 "Lilita One", var(--font); color: var(--rosso-t); }
+.valori .fila { gap: clamp(6px, 2vw, 16px); flex-wrap: nowrap; }
+.valori .fila figure { flex: 0 1 72px; min-width: 0; }
+@media (max-width: 420px) { .valori figcaption { font-size: 0.875rem !important; } }
+.valori .carta-g { --w: 100% !important; }
+
+/* --- i nomi --- */
+#aggiungi { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: end; max-width: 620px; }
+@media (max-width: 480px) { #aggiungi { grid-template-columns: 1fr; } }
+body.torneo #nomi { list-style: none; counter-reset: n; padding: 0; margin: 16px 0; max-width: 620px; }
+body.torneo #nomi li { counter-increment: n; display: flex; align-items: center; gap: 12px; margin: 0; border-top: 1px solid var(--filo); font-weight: 600; color: var(--ink); }
+#nomi li::before { content: counter(n); flex: none; width: 1.6em; font: 400 1.25rem/1 "Lilita One", var(--font); color: var(--rosso-t); }
+#nomi li span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.via { flex: none; border: 0; background: none; min-height: 52px; padding: 0 8px; font: 600 1rem/1 var(--font); color: var(--ink3); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+
+/* --- il tabellone --- */
+#stato { margin-bottom: 14px !important; }
+#stato.campione {
+  display: flex; align-items: center; gap: 22px; max-width: none; padding: 20px 24px; border-radius: 16px; background: var(--rosso-t); color: var(--panna);
+}
+#stato.campione img { width: 74px; height: auto; border-radius: 6px; background: #fffdf6; transform: rotate(-5deg); flex: none; }
+#stato.campione div { min-width: 0; }
+#stato.campione span, #stato.campione small { display: block; font-size: 1.0625rem; color: var(--panna); }
+#stato.campione strong { display: block; font: 400 clamp(1.75rem, 6vw, 2.75rem)/1.08 "Lilita One", var(--font); color: #ffd35a; margin: 4px 0 8px; overflow-wrap: anywhere; }
+
+#turni { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+#turni button { flex: 1 1 auto; min-height: 50px; padding: 0 11px; border-radius: 12px; border: 2px solid #8b8b82; background: #fff; font: 600 1.0625rem/1 var(--font); color: var(--ink); cursor: pointer; }
+#turni button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+
+.partita { border: 2px solid var(--ink); border-radius: 12px; overflow: hidden; background: #fff; width: 100%; }
+.nome {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 58px; padding: 8px 16px; border: 0; background: #fff;
+  font: 600 1.1875rem/1.2 var(--font); color: var(--ink); text-align: left; overflow-wrap: anywhere;
+}
+.nome + .nome { border-top: 1px solid #c9c9c0; }
+button.nome { cursor: pointer; }
+.nome.vince { background: var(--verde-t); color: #fff; font-weight: 700; }
+.nome.vince::after { content: "vince"; flex: none; font-size: 0.9375rem; font-weight: 600; color: #ffd35a; }
+.nome.perde { color: #66665e; }
+.nome.vuoto { background: #f3f3ee; }
+.nome.vuoto::before { content: "da giocare"; color: #66665e; font-weight: 400; font-size: 1rem; }
+button.nome:focus-visible { outline-offset: -4px; border-radius: 10px; }
+button.nome:active { background: #ffe9b0; color: var(--ink); }
+@media (hover: hover) { button.nome:not(.vince):hover { background: #fff1cf; } }
+
+#albero .turno h3, #albero .terzo h3 { font-size: 1.1875rem; margin-bottom: 10px; }
+.nodo.fermo { display: none; }
+.nodo + .nodo { margin-top: 14px; }
+body.torneo main .riposi { margin-top: 14px; }
+.terzo { margin-top: 22px; }
+.avanti { margin-top: 18px; width: 100%; }
+#correzioni { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin: 6px 0 14px; }
+.porta-kit { margin-top: 22px !important; }
+.porta-kit a { font-weight: 600; text-underline-offset: 4px; }
+
+/* Sul telefono un turno alla volta; sul computer l'albero intero. */
+@media (max-width: 879px) {
+  #albero .turno:not(.attivo), #albero .terzo:not(.attivo), #albero .turno h3 { display: none; }
+}
+@media (min-width: 880px) {
+  #turni, .avanti { display: none; }
+  body.pagina.torneo:not(.x) main #tabellone:has(.turni-4), body.pagina.torneo:not(.x) main #tabellone:has(.turni-5) {
+    --largo: min(1240px, 100vw - 64px); width: var(--largo); margin-left: calc((100% - var(--largo)) / 2);
+  }
+  #albero .colonne { display: flex; }
+  #albero .turno { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  #albero .nodi { flex: 1; display: grid; grid-auto-rows: 1fr; }
+  #albero .nodo, #albero .nodo.fermo { display: flex; align-items: center; position: relative; padding: 7px 28px 7px 0; margin: 0; }
+  #albero .nodo.fermo > * { visibility: hidden; }
+  #albero .turno:last-child .nodo { padding-right: 0; }
+  /* I fili fra una partita e la prossima. */
+  #albero .turno:not(:last-child) .nodo:not(.fermo)::after {
+    content: ""; position: absolute; right: 14px; width: 14px; border: solid var(--ink); border-width: 0; height: 50%;
+  }
+  #albero .turno:not(:last-child) .nodo:nth-child(odd)::after { top: 50%; border-width: 2px 2px 0 0 !important; }
+  #albero .turno:not(:last-child) .nodo:nth-child(even)::after { bottom: 50%; border-width: 0 2px 2px 0 !important; }
+  #albero .turno:not(:first-child) .nodo:not(.capo)::before { content: ""; position: absolute; left: -14px; width: 14px; top: 50%; border-top: 2px solid var(--ink); }
+  #albero .nome { min-height: 46px; padding: 6px 12px; font-size: 1.0625rem; }
+  #albero .terzo { width: calc(100% / 4); margin-left: auto; }
+  #albero.turni-2 .terzo { width: 50%; } #albero.turni-3 .terzo { width: calc(100% / 3); } #albero.turni-5 .terzo { width: 20%; }
+  #albero .nome.vince::after { content: "✓"; font-size: 1.125rem; }
+  #albero.turni-5 .nome { font-size: 1rem; padding: 6px 9px; }
+  .riposi { display: none; }
+}
+/* Il sorteggio: i nomi arrivano come carte date. */
+@media (prefers-reduced-motion: no-preference) {
+  #albero.data .nodo { animation: data 420ms var(--entra) both; animation-delay: calc(var(--i, 0) * 60ms); }
+  #albero.data .nodo:nth-child(2) { --i: 1; } #albero.data .nodo:nth-child(3) { --i: 2; } #albero.data .nodo:nth-child(4) { --i: 3; }
+  #albero.data .nodo:nth-child(5) { --i: 4; } #albero.data .nodo:nth-child(6) { --i: 5; } #albero.data .nodo:nth-child(7) { --i: 6; } #albero.data .nodo:nth-child(n+8) { --i: 7; }
+}
+
+/* --- la stampa: solo il foglio chiesto, mai la pagina --- */
+#foglio { display: none; }
+@page { size: A4 portrait; margin: 0; }
+@media print {
+  html, body.pagina { background: #fff !important; margin: 0; padding: 0; }
+  body.torneo > *:not(#foglio) { display: none !important; }
+  #foglio { display: block; -webkit-print-color-adjust: exact; print-color-adjust: exact; color: #1a1210; font-family: var(--font); }
+  /* Un filo di bianco intorno: le stampanti di casa non arrivano al bordo. */
+  .st-locandina { display: block; width: 96%; height: auto; margin: 2% auto 0; border-radius: 0; break-inside: avoid; }
+
+  .st-regole, .st-tabellone { break-inside: avoid; }
+  #foglio .corpo { padding: 8mm 14mm 0; }
+  #foglio header { position: relative; background: #c3271b; color: #fff1cf; padding: 12mm 60mm 8mm 14mm; min-height: 40mm; overflow: hidden; }
+  #foglio h1 { font: 400 40pt/1 "Lilita One", var(--font); color: #fff1cf; margin: 0; }
+  #foglio header p { font-size: 13pt; font-weight: 600; margin: 2.5mm 0 0; color: #fff1cf; }
+  #foglio header img { position: absolute; right: 15mm; top: 7mm; width: 33mm; border-radius: 2mm; background: #fffdf6; transform: rotate(7deg); }
+  #foglio footer { font-size: 9pt; color: #55504c; margin-top: 4mm; }
+  #foglio .regole { list-style: none; margin: 0; padding: 0; counter-reset: r; }
+  #foglio .regole li { font-size: 14pt; line-height: 1.3; padding-left: 12mm; margin: 0 0 2.8mm; max-width: none; position: relative; }
+  #foglio .regole li::before { font-size: 18pt; line-height: 1; top: 0; }
+  #foglio .valori { border-top: .4mm solid #c9c0b4; padding-top: 4mm; }
+  #foglio .valori h3 { font-size: 13.5pt; margin: 0 0 2mm; }
+  #foglio .valori p { font-size: 12pt; margin: 0; }
+  #foglio .fila { display: flex; gap: 7mm; margin: 0 0 2mm; }
+  #foglio .fila figure { flex: 0 0 19mm; margin: 0; text-align: center; }
+  #foglio .carta-g { width: 19mm; box-shadow: 0 0 0 .2mm #b9b0a4; }
+  #foglio .valori figcaption { font-size: 11pt !important; margin-top: 1mm; }
+  #foglio .valori figcaption b { font-size: 15pt; display: inline; margin-left: 1.2mm; }
+
+  .st-tabellone .tab { position: relative; }
+  .st-tabellone .colonne { display: flex; height: 203mm; }
+  .st-tabellone .turno { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
+  .st-tabellone h3 { font-size: 10.5pt; margin: 0 0 2mm; }
+  .st-tabellone .nodi { flex: 1; display: grid; grid-auto-rows: minmax(0, 1fr); }
+  .st-tabellone .nodo, .st-tabellone .nodo.fermo { min-height: 0; display: flex; align-items: center; position: relative; padding: 0 5mm 0 0; margin: 0; }
+  .st-tabellone .nodo.fermo > * { visibility: hidden; }
+  .st-tabellone .turno:last-child .nodo { padding-right: 0; }
+  .st-tabellone .turno:not(:last-child) .nodo:not(.fermo)::after { content: ""; position: absolute; right: 2.5mm; width: 2.5mm; height: 50%; border: solid #1a1210; border-width: 0; }
+  .st-tabellone .turno:not(:last-child) .nodo:nth-child(odd)::after { top: 50%; border-width: .35mm .35mm 0 0 !important; }
+  .st-tabellone .turno:not(:last-child) .nodo:nth-child(even)::after { bottom: 50%; border-width: 0 .35mm .35mm 0 !important; }
+  .st-tabellone .turno:not(:first-child) .nodo:not(.capo)::before { content: ""; position: absolute; left: -2.5mm; width: 2.5mm; top: 50%; border-top: .35mm solid #1a1210; }
+  .st-tabellone .partita { border-width: .35mm; border-radius: 1.6mm; }
+  .st-tabellone .nome { display: flex; min-height: 9.5mm; padding: .6mm 2mm; font-size: 11pt; line-height: 1.08; }
+  .st-tabellone.turni-5 .nome { min-height: 5.6mm; font-size: 8pt; padding: .2mm 1.2mm; }
+  .st-tabellone .nome.vuoto { background: #fff; }
+  .st-tabellone .nome.vuoto::before, .st-tabellone .nome.vince::after { content: none; }
+  .st-tabellone .riposi { display: none; }
+  .st-tabellone .terzo { position: absolute; right: 0; bottom: 0; width: 46mm; margin: 0; }
+  .st-tabellone.turni-2 .terzo { position: static; margin: 6mm 0 0 auto; }
+}
