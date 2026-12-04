@@ -2,15 +2,16 @@
  * IL KIT DEL TORNEO: la pagina (4 dicembre 2026, GROWTH-HACKING leva 2)
  * =====================================================================
  * Tre modi di aprirla: chi organizza (il kit intero), chi riceve il tabellone
- * (`#t=…`, si guarda) e chi inquadra il quadratino della locandina (`#allenati`).
+ * (`#t=…`, si guarda) e chi vuole solo allenarsi (`#allenati`, il link delle prime locandine).
  * Tutto resta in questo telefono (`localStorage`) e nel link che manda chi organizza.
  */
 import { disegnaCarte } from '/settebello/carte.js';
 import * as T from './tabellone.js';
-import { disegna, giornoInParole } from './locandina.js';
+import { disegna, giornoInParole } from './locandina.js?v=2';
 
 const $ = (id) => document.getElementById(id);
 const fai = (tag, classe, testo) => { const e = document.createElement(tag); if (classe) e.className = classe; if (testo != null) e.textContent = testo; return e; };
+const dillo = (dove, testo) => { $(dove).textContent = testo; };
 const radice = document.documentElement.classList;
 const ospite = radice.contains('ospite');
 const CHIAVE = 'torneo-briscola';
@@ -32,45 +33,6 @@ function leggi() {
 }
 function salva() {
   try { localStorage.setItem(CHIAVE, JSON.stringify({ dati: m.dati, nomi: m.nomi, link: m.t ? T.inLink(m.t) : null })); } catch { /* navigazione privata */ }
-}
-
-/* --------------------------------------------------------------- la stampa */
-const foglio = $('foglio');
-const pronta = (img) => (img.decode ? img.decode().catch(() => {}) : new Promise((si) => { img.onload = si; }));
-async function metti(contenuto) {
-  foglio.replaceChildren(contenuto);
-  await Promise.all([...foglio.querySelectorAll('img')].map(pronta));
-}
-async function stampa(contenuto) { await metti(contenuto); window.print(); }
-
-async function fogliaLocandina() {
-  const c = document.createElement('canvas');
-  await disegna(c, m.dati, 2480);
-  const img = fai('img', 'st-locandina');
-  img.alt = 'Locandina del torneo di briscola';
-  img.src = c.toDataURL('image/jpeg', 0.93);
-  return img;
-}
-function testataFoglio(titolo, t) {
-  const h = fai('header');
-  h.append(fai('h1', '', titolo));
-  const dove = [t?.dove ?? m.dati.dove, t?.quando ?? giornoInParole(m.dati.giorno)].filter(Boolean).join(' · ');
-  if (dove) h.append(fai('p', '', dove));
-  const carta = fai('img'); carta.src = 'img/tre-bastoni.webp'; carta.alt = ''; h.append(carta);
-  return h;
-}
-const piedeFoglio = () => fai('footer', '', 'Fatto con settegames.com/briscola/torneo');
-function fogliaRegole() {
-  const d = fai('div', 'st-regole');
-  const corpo = $('foglio-regole').cloneNode(true); corpo.removeAttribute('id'); corpo.className = 'corpo'; corpo.append(piedeFoglio());
-  d.append(testataFoglio('Il regolamento'), corpo);
-  return d;
-}
-function fogliaTabellone(t) {
-  const d = fai('div', `st-tabellone turni-${t.esiti.length}`);
-  const corpo = fai('div', 'corpo'); corpo.append(albero(t, null), piedeFoglio());
-  d.append(testataFoglio('Torneo di briscola', t), corpo);
-  return d;
 }
 
 /* -------------------------------------------------------------- l'albero */
@@ -188,7 +150,6 @@ if (ospite) {
       location.href = `${location.pathname}#tabellone`;
     });
   }
-  addEventListener('beforeprint', () => { if (t && !foglio.firstChild) foglio.replaceChildren(fogliaTabellone(t)); });
 } else if (!radice.contains('allenati')) {
   organizza();
 }
@@ -199,24 +160,28 @@ function organizza() {
   const modulo = $('dati');
 
   /* --- la locandina --- */
-  m.dati = { formato: 'coppie', tinta: 'rossa', ...m.dati };
+  m.dati = { formato: 'coppie', ...m.dati, tinta: m.dati.tinta === 'verde' ? 'verde' : 'rossa' };
   for (const [k, v] of Object.entries(m.dati)) {
     const campo = modulo.elements[k];
     if (campo) campo.value = v;
   }
-  const tela = $('tela');
-  let attesa = 0, giro = 0;
+  const tela = $('tela'), manda = $('manda-locandina');
+  let attesa = 0, giro = 0, file = null;
+  /* La pagina mostra la stessa immagine che si manda, già pronta: Safari apre «Condividi» solo subito dopo il dito. */
   const ridisegna = async () => {
     const mio = ++giro, c = document.createElement('canvas');
-    try { await disegna(c, m.dati, 1050); } catch { return; }
+    try { await disegna(c, m.dati); } catch { return dillo('avviso-locandina', 'La locandina non si è caricata. Riapri la pagina quando hai più rete.'); }
+    const blob = await new Promise((si) => c.toBlob(si, 'image/jpeg', 0.92));
     if (mio !== giro) return;
-    tela.width = c.width; tela.height = c.height; tela.getContext('2d').drawImage(c, 0, 0);
+    file = new File([blob], 'torneo-di-briscola.jpg', { type: 'image/jpeg' });
+    tela.src = c.toDataURL('image/jpeg', 0.92); tela.hidden = false; manda.disabled = false;
   };
   const cambiaFormato = () => {
     const coppie = m.dati.formato !== 'soli';
     document.body.dataset.formato = m.dati.formato;
     $('etichetta-nome').textContent = coppie ? 'Una coppia' : 'Un giocatore';
     $('nome').placeholder = coppie ? 'Anna e Gino' : 'Anna';
+    $('whatsapp-regole').href = `https://wa.me/?text=${encodeURIComponent(regole())}`;
   };
   modulo.addEventListener('submit', (e) => e.preventDefault());
   modulo.addEventListener('input', () => {
@@ -227,35 +192,34 @@ function organizza() {
   });
   const intestazione = () => ({ formato: m.dati.formato, dove: m.dati.dove ?? '', quando: giornoInParole(m.dati.giorno) });
 
-  const occupato = async (tasto, lavoro) => { tasto.disabled = true; try { await lavoro(); } finally { tasto.disabled = false; } };
-  $('stampa-locandina').addEventListener('click', (e) => occupato(e.currentTarget, async () => stampa(await fogliaLocandina())));
-
-  /* Sul telefono si apre «Condividi» (WhatsApp è lì); sul computer si scarica. */
-  const prova = new File(['x'], 'x.jpg', { type: 'image/jpeg' });
-  const condivide = matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [prova] });
-  $('manda-locandina').textContent = condivide ? 'Mandala nel gruppo' : 'Salva come immagine';
-  /* L'immagine è già pronta quando si tocca: Safari apre «Condividi» solo subito dopo il dito. */
-  $('manda-locandina').addEventListener('click', async () => {
-    const blob = await new Promise((si) => tela.toBlob(si, 'image/jpeg', 0.92));
-    const file = new File([blob], 'torneo-di-briscola.jpg', { type: 'image/jpeg' });
+  /* Sul telefono si apre «Condividi» (WhatsApp è lì); sul computer si salva. */
+  const telefono = matchMedia('(pointer: coarse)').matches;
+  const condivide = telefono && navigator.canShare?.({ files: [new File(['x'], 'x.jpg', { type: 'image/jpeg' })] });
+  if (!telefono) manda.textContent = 'Salva la locandina';
+  manda.addEventListener('click', async () => {
     if (condivide) {
       try { await navigator.share({ files: [file] }); return; } catch (err) { if (err.name === 'AbortError') return; }
     }
-    const a = fai('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click();
+    /* Dentro Facebook o WhatsApp non c'è «Condividi» e non si scarica: resta il dito sull'immagine. */
+    if (telefono) return dillo('avviso-locandina', 'Tieni il dito fermo sulla locandina, poi scegli Condividi o Salva.');
+    const a = fai('a'); a.href = URL.createObjectURL(file); a.download = file.name; a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 10000);
-    $('avviso-locandina').textContent = 'Immagine salvata fra i tuoi download.';
+    dillo('avviso-locandina', 'Salvata fra i tuoi download. Ora puoi mandarla a chi vuoi.');
   });
-  $('stampa-regole').addEventListener('click', () => stampa(fogliaRegole()));
-  $('stampa-tabellone').addEventListener('click', () => stampa(fogliaTabellone(m.t)));
-  /* Chi stampa dal menu del browser: la locandina, non la pagina. */
-  addEventListener('beforeprint', () => {
-    if (foglio.firstChild) return;
-    const img = fai('img', 'st-locandina'); img.src = tela.toDataURL('image/jpeg', 0.95); foglio.replaceChildren(img);
-  });
-  addEventListener('afterprint', () => setTimeout(() => foglio.replaceChildren(), 1500));
+
+  /* --- il regolamento: un messaggio da leggere in chat --- */
+  const regole = () => {
+    const righe = [...document.querySelectorAll('.regole li')].filter((li) => li.offsetParent)
+      .map((li, i) => li.innerText.replace(/\s+/g, ' ').trim().replace(li.firstElementChild.textContent, (t) => `${i + 1}. *${t}*`));
+    return ['*Torneo di briscola: il regolamento*', ...righe,
+      '*Dalla più forte:* asso (11 punti), tre (10), re (4), cavallo (3), fante (2). Poi 7, 6, 5, 4 e 2: non valgono punti.'].join('\n\n');
+  };
+  const copia = async (testo, avviso, detto) => {
+    try { await navigator.clipboard.writeText(testo); dillo(avviso, detto); } catch { prompt('Copia da qui:', testo); }
+  };
+  $('copia-regole').addEventListener('click', () => copia(regole(), 'avviso-regole', 'Testo copiato. Incollalo dove vuoi.'));
 
   /* --- i nomi --- */
-  const dillo = (dove, testo) => { $(dove).textContent = testo; };
   const aggiungi = (testo) => {
     let detto = '';
     for (const pezzo of testo.split(/[\n;]+/)) {
@@ -333,10 +297,7 @@ function organizza() {
     ].join('\n');
     $('whatsapp').href = `https://wa.me/?text=${encodeURIComponent(testo)}`;
   }
-  $('copia').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(indirizzo()); dillo('avviso-gara', 'Link copiato. Incollalo dove vuoi.'); }
-    catch { prompt('Copia questo link:', indirizzo()); }
-  });
+  $('copia').addEventListener('click', () => copia(indirizzo(), 'avviso-gara', 'Link copiato. Incollalo dove vuoi.'));
   $('rifai').addEventListener('click', () => {
     if (m.t.esiti.slice(0).some((r) => r.some(Boolean)) && !confirm('I risultati segnati si cancellano. I nomi restano. Vuoi rifare il sorteggio?')) return;
     m.nomi = [...m.t.nomi]; m.t = null; $('correzioni')?.remove(); salva(); mostra(); $('tabellone').scrollIntoView();

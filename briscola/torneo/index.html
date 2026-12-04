@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Torneo di briscola: locandina, regolamento e tabellone</title>
-<meta name="description" content="Organizzi un torneo di briscola? Locandina da stampare, regolamento pronto e tabellone da compilare col telefono e mandare su WhatsApp. Gratis, senza iscriversi.">
+<meta name="description" content="Organizzi un torneo di briscola? Fai la locandina, il regolamento e il tabellone dal telefono e mandali nel gruppo WhatsApp. Gratis, senza iscriversi.">
 <link rel="canonical" href="https://settegames.com/briscola/torneo/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="SetteGames">
 <meta property="og:title" content="Torneo di briscola">
-<meta property="og:description" content="Il tabellone, il regolamento e la locandina.">
+<meta property="og:description" content="Locandina, regolamento e tabellone da mandare nel gruppo.">
 <meta property="og:url" content="https://settegames.com/briscola/torneo/">
 <meta property="og:image" content="https://settegames.com/briscola/torneo/img/anteprima.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<!-- Chi apre il link di un tabellone (#t=…) o il quadratino della locandina (#allenati) vede solo quello. -->
+<!-- Chi apre il link di un tabellone (#t=…) o «Allenati» (#allenati, sulle prime locandine) vede solo quello. -->
 <script>(function(h){var c=document.documentElement.classList;if(h.indexOf('#t=')===0)c.add('ospite');else if(h==='#allenati')c.add('allenati')})(location.hash)</script>
 <!--sg:testa-->
 <link rel="stylesheet" href="/pop.css">
@@ -25,10 +25,11 @@
 <link rel="stylesheet" href="../../stile.css">
 <link rel="stylesheet" href="/settebello/guide.css">
 <link rel="stylesheet" href="../briscola.css">
-<link rel="stylesheet" href="torneo.css">
+<link rel="stylesheet" href="torneo.css?v=2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SetteGames", "item": "https://settegames.com/"}, {"@type": "ListItem", "position": 2, "name": "Briscola Online", "item": "https://settegames.com/briscola/"}, {"@type": "ListItem", "position": 3, "name": "Torneo di briscola", "item": "https://settegames.com/briscola/torneo/"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quante coppie servono per un torneo di briscola?", "acceptedAnswer": {"@type": "Answer", "text": "Da 2 a 32. Con 8 o 16 il tabellone viene pieno, ma funziona con qualunque numero."}}, {"@type": "Question", "name": "E se siamo dispari?", "acceptedAnswer": {"@type": "Answer", "text": "Qualcuno riposa al primo turno ed entra al secondo. Chi riposa lo decide il sorteggio."}}, {"@type": "Question", "name": "Quanti mazzi e quanti tavoli servono?", "acceptedAnswer": {"@type": "Answer", "text": "Un mazzo da 40 e un tavolo per ogni partita del primo turno. Con 8 coppie: 4 tavoli e 4 mazzi."}}, {"@type": "Question", "name": "Quanto dura un torneo di briscola?", "acceptedAnswer": {"@type": "Answer", "text": "Conta circa mezz'ora a turno. Con 8 coppie i turni sono 3: un'ora e mezza. Con 16 sono 4: due ore."}}, {"@type": "Question", "name": "Servono permessi?", "acceptedAnswer": {"@type": "Answer", "text": "Se chiedi una quota o metti dei premi, senti prima il Comune o la tua associazione."}}, {"@type": "Question", "name": "Dove finiscono i nomi che scrivo?", "acceptedAnswer": {"@type": "Answer", "text": "Restano nel tuo telefono e nel link che mandi tu. A noi non arriva niente."}}]}</script>
-<script type="module" src="torneo.js"></script>
+<!-- ?v= sale quando i file cambiano insieme: mai la pagina nuova coi pezzi vecchi in memoria. -->
+<script type="module" src="torneo.js?v=2"></script>
 </head>
 <body class="pagina torneo">
 <!--sg:testata-->
@@ -74,11 +75,12 @@
 
   <header class="cappello kit">
     <h1>Il tuo torneo di briscola, pronto in tre passi</h1>
-    <p>Al bar, in parrocchia, al circolo. È gratis e non devi iscriverti.</p>
+    <p>Scrivi, mandi nel gruppo e giochi. È gratis e non devi iscriverti.</p>
+    <!-- Disegni dentro la pagina: nessun file da scaricare, quindi niente che possa mancare. -->
     <ol class="passi">
-      <li><a href="#locandina"><img src="img/passo-locandina.webp" alt="" width="300" height="424"><span><b>1</b> Appendi la locandina</span></a></li>
-      <li><a href="#regolamento"><img src="img/passo-regolamento.webp" alt="" width="300" height="424"><span><b>2</b> Stampa il regolamento</span></a></li>
-      <li><a href="#tabellone"><img src="img/passo-tabellone.webp" alt="" width="300" height="424"><span><b>3</b> Segna chi vince</span></a></li>
+      <li><a href="#locandina"><svg viewBox="0 0 160 200" width="160" height="200" aria-hidden="true"><rect width="160" height="200" fill="#c3271b"/><circle cx="80" cy="112" r="52" fill="#f6b318"/><g transform="translate(42 122) rotate(-11)"><rect x="-21" y="-33" width="42" height="66" rx="4" fill="#fffdf6" stroke="#2b0f0a" stroke-width="1"/><circle cx="0" cy="-15" r="8" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="-15" r="3.6" fill="#c3271b"/><circle cx="0" cy="15" r="8" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="15" r="3.6" fill="#c3271b"/></g><g transform="translate(118 122) rotate(11)"><rect x="-21" y="-33" width="42" height="66" rx="4" fill="#fffdf6" stroke="#2b0f0a" stroke-width="1"/><circle cx="0" cy="-19" r="7" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="-19" r="3.15" fill="#c3271b"/><circle cx="0" cy="0" r="7" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="0" r="3.15" fill="#c3271b"/><circle cx="0" cy="19" r="7" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="19" r="3.15" fill="#c3271b"/></g><g transform="translate(80 112) rotate(0)"><rect x="-21" y="-33" width="42" height="66" rx="4" fill="#fffdf6" stroke="#2b0f0a" stroke-width="1"/><circle cx="0" cy="0" r="14" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="0" r="6.3" fill="#c3271b"/></g><text x="10" y="34" textLength="140" lengthAdjust="spacingAndGlyphs" font-size="30" fill="#fff1cf">TORNEO DI</text><text x="10" y="64" textLength="140" lengthAdjust="spacingAndGlyphs" font-size="32" fill="#fff1cf">BRISCOLA</text><rect y="154" width="160" height="46" fill="#fff6e0"/><rect x="10" y="164" width="112" height="10" rx="2" fill="#2b0f0a"/><rect x="10" y="181" width="76" height="7" rx="2" fill="#8d7a6c"/></svg><span><b>1</b> Manda la locandina</span></a></li>
+      <li><a href="#regolamento"><svg viewBox="0 0 160 200" width="160" height="200" aria-hidden="true"><rect width="160" height="200" fill="#fff6e0"/><rect width="160" height="42" fill="#c3271b"/><text x="14" y="31" textLength="92" lengthAdjust="spacingAndGlyphs" font-size="27" fill="#fff1cf">REGOLE</text><text x="14" y="73" font-size="25" fill="#c3271b">1</text><rect x="38" y="56" width="106" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="67" width="78" height="7" rx="2" fill="#b9aca0"/><text x="14" y="104" font-size="25" fill="#c3271b">2</text><rect x="38" y="87" width="98" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="98" width="88" height="7" rx="2" fill="#b9aca0"/><text x="14" y="135" font-size="25" fill="#c3271b">3</text><rect x="38" y="118" width="106" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="129" width="60" height="7" rx="2" fill="#b9aca0"/><text x="14" y="166" font-size="25" fill="#c3271b">4</text><rect x="38" y="149" width="90" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="160" width="70" height="7" rx="2" fill="#b9aca0"/></svg><span><b>2</b> Manda le regole</span></a></li>
+      <li><a href="#tabellone"><svg viewBox="0 0 160 200" width="160" height="200" aria-hidden="true"><rect width="160" height="200" fill="#fff6e0"/><rect width="160" height="42" fill="#0f5a3c"/><text x="14" y="31" textLength="104" lengthAdjust="spacingAndGlyphs" font-size="27" fill="#fff1cf">CHI VINCE</text><path d="M68 84H80V158H68M80 121H92" fill="none" stroke="#2b0f0a" stroke-width="2"/><rect x="12" y="70" width="56" height="28" rx="4" fill="#fff" stroke="#2b0f0a" stroke-width="2"/><rect x="12" y="70" width="56" height="14" rx="3" fill="#0f5a3c"/><rect x="19" y="75" width="32" height="4" rx="2" fill="#fff"/><rect x="19" y="89" width="26" height="4" rx="2" fill="#8d7a6c"/><rect x="12" y="144" width="56" height="28" rx="4" fill="#fff" stroke="#2b0f0a" stroke-width="2"/><rect x="12" y="158" width="56" height="14" rx="3" fill="#0f5a3c"/><rect x="19" y="149" width="32" height="4" rx="2" fill="#8d7a6c"/><rect x="19" y="163" width="26" height="4" rx="2" fill="#fff"/><rect x="92" y="107" width="56" height="28" rx="4" fill="#fff" stroke="#2b0f0a" stroke-width="2"/><rect x="92" y="107" width="56" height="14" rx="3" fill="#0f5a3c"/><rect x="99" y="112" width="32" height="4" rx="2" fill="#fff"/><rect x="99" y="126" width="26" height="4" rx="2" fill="#8d7a6c"/></svg><span><b>3</b> Segna chi vince</span></a></li>
     </ol>
   </header>
 
@@ -94,7 +96,7 @@
 
   <section id="locandina" class="kit">
     <h2><span class="num">1</span> La locandina</h2>
-    <p>Scrivi quello che sai. Il resto lo aggiungi a penna.</p>
+    <p>Scrivi quello che sai. Quello che lasci vuoto non si vede.</p>
     <div class="banco">
       <form id="dati" autocomplete="off">
         <fieldset class="scelta"><legend>Come si gioca</legend>
@@ -112,41 +114,42 @@
         <fieldset class="scelta tinte"><legend>Colore</legend>
           <label><input type="radio" name="tinta" value="rossa" checked><span>Rossa</span></label>
           <label><input type="radio" name="tinta" value="verde"><span>Verde</span></label>
-          <label><input type="radio" name="tinta" value="chiara"><span>Bianca, usa poco inchiostro</span></label>
         </fieldset>
       </form>
       <div class="foglio-vivo">
-        <canvas id="tela" width="210" height="297" role="img" aria-label="La tua locandina"></canvas>
+        <div class="tela"><img id="tela" alt="La tua locandina" width="1080" height="1350" hidden></div>
         <p class="tasti">
-          <button class="tasto" type="button" id="stampa-locandina">Stampa la locandina</button>
-          <button class="tasto piano" type="button" id="manda-locandina">Mandala su WhatsApp</button>
+          <button class="tasto" type="button" id="manda-locandina" disabled>Manda la locandina</button>
         </p>
+        <p class="avviso" id="avviso-locandina" role="status"></p>
       </div>
     </div>
-    <p class="avviso" id="avviso-locandina" role="status"></p>
   </section>
 
   <section id="regolamento" class="per-tutti">
     <h2><span class="num kit">2</span> Il regolamento</h2>
-    <div id="foglio-regole">
-      <ol class="regole">
-        <li><b>Il torneo.</b> Le partite si tirano a sorte. Chi vince due partite su tre passa il turno. Chi perde esce.</li>
-        <li><b>Le carte.</b> Mazzo da 40, tre carte a testa. Si gira una carta: il suo seme è la briscola.</li>
-        <li class="solo-coppie"><b>Le coppie.</b> I compagni si siedono di fronte. I punti delle loro prese si sommano.</li>
-        <li><b>Chi comincia.</b> Apre chi siede dopo il mazziere. Alla partita dopo, le carte le dà il giocatore seguente.</li>
-        <li><b>Cosa si gioca.</b> Quello che vuoi. Non devi rispondere al seme.</li>
-        <li><b>Chi prende.</b> La briscola più alta. Se non ce ne sono, la carta più alta del seme uscito per primo.</li>
-        <li><b>Si pesca.</b> Chi prende pesca per primo, poi gli altri a giro. Chi prende gioca anche per primo.</li>
-        <li><b>Chi vince.</b> I punti sono 120: ne servono 61. Se finisce 60 a 60, quella partita si rigioca.</li>
-        <li><b>Al tavolo.</b> Carta giocata non si riprende. <span class="solo-coppie">Segni fra compagni: si decide prima, e vale per tutti.</span> Sui dubbi decide chi organizza.</li>
-      </ol>
-      <div class="valori">
-        <h3>Dalla più forte alla più debole</h3>
-        <div class="fila"><figure><span data-carta="coppe-1" data-larghezza="54"></span><figcaption>Asso<b>11</b></figcaption></figure><figure><span data-carta="coppe-3" data-larghezza="54"></span><figcaption>Tre<b>10</b></figcaption></figure><figure><span data-carta="coppe-10" data-larghezza="54"></span><figcaption>Re<b>4</b></figcaption></figure><figure><span data-carta="coppe-9" data-larghezza="54"></span><figcaption>Cavallo<b>3</b></figcaption></figure><figure><span data-carta="coppe-8" data-larghezza="54"></span><figcaption>Fante<b>2</b></figcaption></figure></div>
-        <p>Poi 7, 6, 5, 4 e 2: non valgono punti.</p>
-      </div>
+    <p class="kit">Mandalo nel gruppo prima di giocare, così al tavolo non si discute.</p>
+    <p class="tasti kit">
+      <a class="tasto" id="whatsapp-regole" target="_blank" rel="noopener" href="https://wa.me/">Manda su WhatsApp</a>
+      <button class="tasto piano" type="button" id="copia-regole">Copia il testo</button>
+    </p>
+    <p class="avviso" id="avviso-regole" role="status"></p>
+    <ol class="regole">
+      <li><b>Il torneo.</b> Le partite si tirano a sorte. Chi vince due partite su tre passa il turno. Chi perde esce.</li>
+      <li><b>Le carte.</b> Mazzo da 40, tre carte a testa. Si gira una carta: il suo seme è la briscola.</li>
+      <li class="solo-coppie"><b>Le coppie.</b> I compagni si siedono di fronte. I punti delle loro prese si sommano.</li>
+      <li><b>Chi comincia.</b> Apre chi siede dopo il mazziere. Alla partita dopo, le carte le dà il giocatore seguente.</li>
+      <li><b>Cosa si gioca.</b> Quello che vuoi. Non devi rispondere al seme.</li>
+      <li><b>Chi prende.</b> La briscola più alta. Se non ce ne sono, la carta più alta del seme uscito per primo.</li>
+      <li><b>Si pesca.</b> Chi prende pesca per primo, poi gli altri a giro. Chi prende gioca anche per primo.</li>
+      <li><b>Chi vince.</b> I punti sono 120: ne servono 61. Se finisce 60 a 60, quella partita si rigioca.</li>
+      <li><b>Al tavolo.</b> Carta giocata non si riprende. <span class="solo-coppie">Segni fra compagni: si decide prima, e vale per tutti.</span> Sui dubbi decide chi organizza.</li>
+    </ol>
+    <div class="valori">
+      <h3>Dalla più forte alla più debole</h3>
+      <div class="fila"><figure><span data-carta="coppe-1" data-larghezza="54"></span><figcaption>Asso<b>11</b></figcaption></figure><figure><span data-carta="coppe-3" data-larghezza="54"></span><figcaption>Tre<b>10</b></figcaption></figure><figure><span data-carta="coppe-10" data-larghezza="54"></span><figcaption>Re<b>4</b></figcaption></figure><figure><span data-carta="coppe-9" data-larghezza="54"></span><figcaption>Cavallo<b>3</b></figcaption></figure><figure><span data-carta="coppe-8" data-larghezza="54"></span><figcaption>Fante<b>2</b></figcaption></figure></div>
+      <p>Poi 7, 6, 5, 4 e 2: non valgono punti.</p>
     </div>
-    <p class="tasti kit"><button class="tasto" type="button" id="stampa-regole">Stampa il regolamento</button></p>
     <p class="kit">Mai giocato? <a href="../regole/">Come si gioca a briscola</a>, con gli esempi.</p>
   </section>
 
@@ -168,9 +171,8 @@
       <div id="albero"></div>
       <p class="avviso" id="avviso-gara" role="status"></p>
       <p class="tasti kit">
-        <a class="tasto" id="whatsapp" target="_blank" rel="noopener">Manda il tabellone su WhatsApp</a>
+        <a class="tasto" id="whatsapp" target="_blank" rel="noopener">Manda su WhatsApp</a>
         <button class="tasto piano" type="button" id="copia">Copia il link</button>
-        <button class="tasto piano" type="button" id="stampa-tabellone">Stampa</button>
       </p>
       <p class="tasti piccoli kit">
         <button class="link" type="button" id="correggi">Correggi un nome</button>
@@ -238,6 +240,5 @@
 </footer>
 <script src="/sito.js" defer></script>
 <!--/sg:piede-->
-<div id="foglio" aria-hidden="true"></div>
 </body>
 </html>

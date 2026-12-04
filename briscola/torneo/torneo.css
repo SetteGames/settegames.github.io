@@ -23,17 +23,14 @@ body.torneo h2 { font-size: clamp(1.75rem, 4vw, 2.25rem); display: flex; align-i
   background: var(--rosso-t); color: var(--panna); font: 400 1.75rem/1 "Lilita One", var(--font);
 }
 
-/* --- i tre passi: i tre fogli che si portano a casa --- */
+/* --- i tre passi: disegni SVG dentro la pagina --- */
 .cappello.kit h1 { max-width: 17ch; }
 body.torneo .passi { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 3vw, 32px); }
 body.torneo .passi li { margin: 0; }
 .cappello .passi a[href] { display: block; text-decoration: none !important; color: var(--bianco); font-weight: 700; line-height: 1.25; font-size: clamp(0.9375rem, 2.6vw, 1.25rem); }
-.passi img { width: 100%; height: auto; border-radius: 4px; margin-bottom: 14px; transition: transform var(--normale) var(--entra); background: var(--panna); }
-.passi li:nth-child(1) img { transform: rotate(-2.5deg); }
-.passi li:nth-child(2) img { transform: rotate(1.2deg); }
-.passi li:nth-child(3) img { transform: rotate(-1deg); }
+.passi svg { display: block; width: 100%; height: auto; border-radius: 6px; margin-bottom: 14px; }
+.passi text { font-family: "Lilita One", var(--font); }
 .passi b { display: block; color: var(--lime); font: 400 1.75em/1.1 "Lilita One", var(--font); }
-@media (hover: hover) { .passi a:hover img { transform: rotate(0) translateY(-6px); } }
 body.pagina main .tasto.ripresa { margin-top: 22px; min-height: 60px; font-size: 1.125rem; }
 
 /* --- campi e tasti grandi --- */
@@ -62,7 +59,6 @@ body.pagina.torneo main .tasto { min-height: 60px; font-size: 1.125rem; padding:
 .scelta input:focus-visible + span { outline: 3px solid var(--magenta); outline-offset: 2px; }
 .tinte span::before { content: ""; width: 20px; height: 20px; border-radius: 50%; background: var(--rosso-t); border: 2px solid #fff; box-shadow: 0 0 0 1px #8b8b82; }
 .tinte label:nth-of-type(2) span::before { background: var(--verde-t); }
-.tinte label:nth-of-type(3) span::before { background: #fff; }
 body.torneo main .avviso { font-weight: 600; color: var(--ink); margin: 10px 0 0; }
 .avviso:empty { display: none; }
 .link { border: 0; background: none; padding: 12px 4px; min-height: 48px; font: 600 1.0625rem/1.3 var(--font); color: var(--ink); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; text-align: left; }
@@ -71,7 +67,7 @@ body.torneo main .avviso { font-weight: 600; color: var(--ink); margin: 10px 0 0
 /* --- la locandina --- */
 .banco { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; margin: 20px 0 12px; }
 #dati { display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; align-content: start; min-width: 0; }
-#tela { display: block; width: 100%; height: auto; aspect-ratio: 210 / 297; background: var(--rosso-t); box-shadow: 0 1px 0 rgba(19,19,19,.2), 0 16px 34px rgba(19,19,19,.2); }
+.tela { aspect-ratio: 4 / 5; background: var(--rosso-t); box-shadow: 0 1px 0 rgba(19,19,19,.2), 0 16px 34px rgba(19,19,19,.2); }
 .foglio-vivo .tasti { margin-top: 20px; }
 .foglio-vivo .tasto { flex: 1 1 100%; }
 @media (min-width: 780px) {
@@ -174,55 +170,4 @@ body.torneo main .riposi { margin-top: 14px; }
   #albero.data .nodo { animation: data 420ms var(--entra) both; animation-delay: calc(var(--i, 0) * 60ms); }
   #albero.data .nodo:nth-child(2) { --i: 1; } #albero.data .nodo:nth-child(3) { --i: 2; } #albero.data .nodo:nth-child(4) { --i: 3; }
   #albero.data .nodo:nth-child(5) { --i: 4; } #albero.data .nodo:nth-child(6) { --i: 5; } #albero.data .nodo:nth-child(7) { --i: 6; } #albero.data .nodo:nth-child(n+8) { --i: 7; }
-}
-
-/* --- la stampa: solo il foglio chiesto, mai la pagina --- */
-#foglio { display: none; }
-@page { size: A4 portrait; margin: 0; }
-@media print {
-  html, body.pagina { background: #fff !important; margin: 0; padding: 0; }
-  body.torneo > *:not(#foglio) { display: none !important; }
-  #foglio { display: block; -webkit-print-color-adjust: exact; print-color-adjust: exact; color: #1a1210; font-family: var(--font); }
-  /* Un filo di bianco intorno: le stampanti di casa non arrivano al bordo. */
-  .st-locandina { display: block; width: 96%; height: auto; margin: 2% auto 0; border-radius: 0; break-inside: avoid; }
-
-  .st-regole, .st-tabellone { break-inside: avoid; }
-  #foglio .corpo { padding: 8mm 14mm 0; }
-  #foglio header { position: relative; background: #c3271b; color: #fff1cf; padding: 12mm 60mm 8mm 14mm; min-height: 40mm; overflow: hidden; }
-  #foglio h1 { font: 400 40pt/1 "Lilita One", var(--font); color: #fff1cf; margin: 0; }
-  #foglio header p { font-size: 13pt; font-weight: 600; margin: 2.5mm 0 0; color: #fff1cf; }
-  #foglio header img { position: absolute; right: 15mm; top: 7mm; width: 33mm; border-radius: 2mm; background: #fffdf6; transform: rotate(7deg); }
-  #foglio footer { font-size: 9pt; color: #55504c; margin-top: 4mm; }
-  #foglio .regole { list-style: none; margin: 0; padding: 0; counter-reset: r; }
-  #foglio .regole li { font-size: 14pt; line-height: 1.3; padding-left: 12mm; margin: 0 0 2.8mm; max-width: none; position: relative; }
-  #foglio .regole li::before { font-size: 18pt; line-height: 1; top: 0; }
-  #foglio .valori { border-top: .4mm solid #c9c0b4; padding-top: 4mm; }
-  #foglio .valori h3 { font-size: 13.5pt; margin: 0 0 2mm; }
-  #foglio .valori p { font-size: 12pt; margin: 0; }
-  #foglio .fila { display: flex; gap: 7mm; margin: 0 0 2mm; }
-  #foglio .fila figure { flex: 0 0 19mm; margin: 0; text-align: center; }
-  #foglio .carta-g { width: 19mm; box-shadow: 0 0 0 .2mm #b9b0a4; }
-  #foglio .valori figcaption { font-size: 11pt !important; margin-top: 1mm; }
-  #foglio .valori figcaption b { font-size: 15pt; display: inline; margin-left: 1.2mm; }
-
-  .st-tabellone .tab { position: relative; }
-  .st-tabellone .colonne { display: flex; height: 203mm; }
-  .st-tabellone .turno { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; }
-  .st-tabellone h3 { font-size: 10.5pt; margin: 0 0 2mm; }
-  .st-tabellone .nodi { flex: 1; display: grid; grid-auto-rows: minmax(0, 1fr); }
-  .st-tabellone .nodo, .st-tabellone .nodo.fermo { min-height: 0; display: flex; align-items: center; position: relative; padding: 0 5mm 0 0; margin: 0; }
-  .st-tabellone .nodo.fermo > * { visibility: hidden; }
-  .st-tabellone .turno:last-child .nodo { padding-right: 0; }
-  .st-tabellone .turno:not(:last-child) .nodo:not(.fermo)::after { content: ""; position: absolute; right: 2.5mm; width: 2.5mm; height: 50%; border: solid #1a1210; border-width: 0; }
-  .st-tabellone .turno:not(:last-child) .nodo:nth-child(odd)::after { top: 50%; border-width: .35mm .35mm 0 0 !important; }
-  .st-tabellone .turno:not(:last-child) .nodo:nth-child(even)::after { bottom: 50%; border-width: 0 .35mm .35mm 0 !important; }
-  .st-tabellone .turno:not(:first-child) .nodo:not(.capo)::before { content: ""; position: absolute; left: -2.5mm; width: 2.5mm; top: 50%; border-top: .35mm solid #1a1210; }
-  .st-tabellone .partita { border-width: .35mm; border-radius: 1.6mm; }
-  .st-tabellone .nome { display: flex; min-height: 9.5mm; padding: .6mm 2mm; font-size: 11pt; line-height: 1.08; }
-  .st-tabellone.turni-5 .nome { min-height: 5.6mm; font-size: 8pt; padding: .2mm 1.2mm; }
-  .st-tabellone .nome.vuoto { background: #fff; }
-  .st-tabellone .nome.vuoto::before, .st-tabellone .nome.vince::after { content: none; }
-  .st-tabellone .riposi { display: none; }
-  .st-tabellone .terzo { position: absolute; right: 0; bottom: 0; width: 46mm; margin: 0; }
-  .st-tabellone.turni-2 .terzo { position: static; margin: 6mm 0 0 auto; }
 }
