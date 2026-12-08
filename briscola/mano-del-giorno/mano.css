@@ -1,0 +1,21 @@
+/*
+  LA MANO DEL GIORNO DI BRISCOLA (8 dicembre 2026)
+  Sopra `/settebello/guide.css` (tavolo verde, carte, conti) e `../briscola.css`: qui solo quello che serve alla mano.
+*/
+.mano-g button:disabled { cursor: default; }
+.mano-g .colonna { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.mano-g .didascalia { min-height: 1em; font-weight: 700; font-size: 0.8125rem; line-height: 1; color: rgba(255, 255, 255, .9); }
+.mano-g button.migliore .carta-g { box-shadow: 0 0 0 4px var(--lime), 0 10px 22px rgba(0, 0, 0, .35); }
+.mano-g button.migliore .didascalia { color: var(--lime); }
+.mano-g button[aria-pressed="true"]:not(.migliore) .carta-g { box-shadow: 0 0 0 4px var(--magenta, #ff3d8b), 0 10px 22px rgba(0, 0, 0, .35); }
+.mano-g button:focus-visible { outline: 3px solid var(--lime); outline-offset: 4px; }
+.uscite { margin: 0 0 16px; }
+.uscite .etichetta-u { margin: 10px 0 4px; font-weight: 700; font-size: 0.875rem; color: var(--ink3); }
+.uscite .fila { margin: 0 0 6px; gap: 4px; }
+#esito { font-weight: 700; font-size: 1.125rem; margin: 6px 0 8px; }
+#esito.giusta { color: var(--classica-s); }
+#esito.sbagliata { color: var(--quattro-s); }
+#dettaglio p { margin: 0 0 8px; }
+@media (prefers-reduced-motion: no-preference) {
+  .mano-g .carta-g { transition: transform .12s ease, box-shadow .12s ease; }
+}

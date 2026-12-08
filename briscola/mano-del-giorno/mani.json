@@ -1,0 +1,2381 @@
+[
+ {
+  "giorno": "2026-12-08",
+  "seme": 546548881,
+  "mano": [
+   "coppe-4",
+   "spade-1",
+   "denari-5"
+  ],
+  "briscola": "denari-1",
+  "semeBriscola": "denari",
+  "aperta": "coppe-8",
+  "mazzo": 6,
+  "punti": {
+   "tu": 34,
+   "lui": 40
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-3",
+    "denari-10",
+    "denari-9",
+    "denari-7",
+    "denari-6",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "coppe-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "spade-1": 54.6,
+   "denari-5": 53.9,
+   "coppe-4": 65.6
+  },
+  "soluzione": {
+   "carta": "coppe-4",
+   "testo": "il quattro di coppe"
+  },
+  "perche": [
+   "Lasci la presa con un liscio: gli dai 2 punti, ma tieni in mano il cinque di denari e l'asso di spade.",
+   "In media finisci a 65,6 punti, contro 54,6 con la seconda scelta, l'asso di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 11.1,
+  "sicura": 0.9,
+  "sigma": 59.6,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-09",
+  "seme": 528514514,
+  "mano": [
+   "denari-2",
+   "spade-7",
+   "coppe-9"
+  ],
+  "briscola": "bastoni-1",
+  "semeBriscola": "bastoni",
+  "aperta": "spade-9",
+  "mazzo": 2,
+  "punti": {
+   "tu": 51,
+   "lui": 38
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-3",
+    "bastoni-10",
+    "bastoni-9",
+    "bastoni-8",
+    "bastoni-7",
+    "bastoni-6",
+    "bastoni-5",
+    "bastoni-4",
+    "bastoni-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "denari-1",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "coppe-9": 72,
+   "denari-2": 79,
+   "spade-7": 75
+  },
+  "soluzione": {
+   "carta": "denari-2",
+   "testo": "il due di denari"
+  },
+  "perche": [
+   "Lasci la presa (3 punti a lui): l'ultima carta del mazzo è la briscola girata, l'asso di bastoni, e così la peschi tu, mentre lui pesca la carta coperta.",
+   "In media finisci a 79 punti, contro 75 con la seconda scelta, il sette di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 4,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-10",
+  "seme": 2455176940,
+  "mano": [
+   "spade-3",
+   "coppe-1",
+   "denari-6"
+  ],
+  "briscola": "denari-4",
+  "semeBriscola": "denari",
+  "aperta": "spade-5",
+  "mazzo": 6,
+  "punti": {
+   "tu": 39,
+   "lui": 35
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-3",
+    "denari-10",
+    "denari-9",
+    "denari-8",
+    "denari-7",
+    "denari-5"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3"
+   ]
+  },
+  "valori": {
+   "coppe-1": 59.7,
+   "denari-6": 61.7,
+   "spade-3": 68.4
+  },
+  "soluzione": {
+   "carta": "spade-3",
+   "testo": "il tre di spade"
+  },
+  "perche": [
+   "Prendi di seme con il tre di spade: la presa vale 10 punti e non spendi briscole.",
+   "In media finisci a 68,4 punti, contro 61,7 con la seconda scelta, il sei di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 6.7,
+  "sicura": 0.82,
+  "sigma": 25.9,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-11",
+  "seme": 2471954559,
+  "mano": [
+   "spade-1",
+   "denari-1",
+   "coppe-5"
+  ],
+  "briscola": "coppe-6",
+  "semeBriscola": "coppe",
+  "aperta": "coppe-7",
+  "mazzo": 10,
+  "punti": {
+   "tu": 33,
+   "lui": 30
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-3",
+    "coppe-10",
+    "coppe-9",
+    "coppe-4"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3"
+   ]
+  },
+  "valori": {
+   "spade-1": 60,
+   "denari-1": 59.6,
+   "coppe-5": 68.5
+  },
+  "soluzione": {
+   "carta": "coppe-5",
+   "testo": "il cinque di coppe"
+  },
+  "perche": [
+   "In tavola non c'è niente che valga: lasci la presa con una briscola piccola e tieni in mano l'asso di denari e l'asso di spade.",
+   "In media finisci a 68,5 punti, contro 60 con la seconda scelta, l'asso di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 8.5,
+  "sicura": 0.86,
+  "sigma": 58.4,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-12",
+  "seme": 2486951785,
+  "mano": [
+   "coppe-2",
+   "bastoni-9",
+   "bastoni-1"
+  ],
+  "briscola": "spade-3",
+  "semeBriscola": "spade",
+  "aperta": "bastoni-5",
+  "mazzo": 2,
+  "punti": {
+   "tu": 40,
+   "lui": 31
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-1",
+    "spade-10",
+    "spade-9",
+    "spade-8",
+    "spade-7",
+    "spade-6",
+    "spade-5",
+    "spade-4",
+    "spade-2"
+   ],
+   "carichi": [
+    "coppe-3",
+    "denari-1",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "bastoni-1": 53.2,
+   "bastoni-9": 54.1,
+   "coppe-2": 76
+  },
+  "soluzione": {
+   "carta": "coppe-2",
+   "testo": "il due di coppe"
+  },
+  "perche": [
+   "Lasci la presa: l'ultima carta del mazzo è la briscola girata, il tre di spade, e così la peschi tu, mentre lui pesca la carta coperta.",
+   "In media finisci a 76 punti, contro 54,1 con la seconda scelta, il cavallo di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 21.9,
+  "sicura": 1,
+  "sigma": 95.8,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-13",
+  "seme": 2506347629,
+  "mano": [
+   "denari-7",
+   "coppe-3",
+   "spade-1"
+  ],
+  "briscola": "bastoni-7",
+  "semeBriscola": "bastoni",
+  "aperta": "coppe-9",
+  "mazzo": 4,
+  "punti": {
+   "tu": 45,
+   "lui": 43
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-3",
+    "bastoni-10",
+    "bastoni-9",
+    "bastoni-8",
+    "bastoni-4",
+    "bastoni-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "denari-1",
+    "denari-3",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "coppe-3": 68.9,
+   "spade-1": 58.8,
+   "denari-7": 60.7
+  },
+  "soluzione": {
+   "carta": "coppe-3",
+   "testo": "il tre di coppe"
+  },
+  "perche": [
+   "Prendi di seme con il tre di coppe: la presa vale 13 punti e non spendi briscole.",
+   "In media finisci a 68,9 punti, contro 60,7 con la seconda scelta, il sette di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 8.2,
+  "sicura": 0.84,
+  "sigma": 46.2,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-14",
+  "seme": 2389742128,
+  "mano": [
+   "spade-5",
+   "coppe-7",
+   "coppe-10"
+  ],
+  "briscola": "bastoni-5",
+  "semeBriscola": "bastoni",
+  "aperta": "coppe-9",
+  "mazzo": 4,
+  "punti": {
+   "tu": 48,
+   "lui": 49
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-3",
+    "bastoni-10",
+    "bastoni-9",
+    "bastoni-6",
+    "bastoni-4",
+    "bastoni-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "denari-1",
+    "denari-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "coppe-10": 65.5,
+   "spade-5": 58.9,
+   "coppe-7": 59.5
+  },
+  "soluzione": {
+   "carta": "coppe-10",
+   "testo": "il re di coppe"
+  },
+  "perche": [
+   "Prendi di seme con il re di coppe: la presa vale 7 punti e non spendi briscole.",
+   "In media finisci a 65,5 punti, contro 59,5 con la seconda scelta, il sette di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 6,
+  "sicura": 1,
+  "sigma": 57.9,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-15",
+  "seme": 2403901522,
+  "mano": [
+   "bastoni-9",
+   "denari-9",
+   "bastoni-3"
+  ],
+  "briscola": "spade-10",
+  "semeBriscola": "spade",
+  "aperta": "coppe-7",
+  "mazzo": 2,
+  "punti": {
+   "tu": 22,
+   "lui": 56
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-1",
+    "spade-3",
+    "spade-9",
+    "spade-8",
+    "spade-7",
+    "spade-6",
+    "spade-5",
+    "spade-4",
+    "spade-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "coppe-3",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "bastoni-9": 47,
+   "bastoni-3": 40,
+   "denari-9": 61
+  },
+  "soluzione": {
+   "carta": "denari-9",
+   "testo": "il cavallo di denari"
+  },
+  "perche": [
+   "Lasci la presa (3 punti a lui): l'ultima carta del mazzo è la briscola girata, il re di spade, e così la peschi tu, mentre lui pesca la carta coperta.",
+   "In media finisci a 61 punti, contro 47 con la seconda scelta, il cavallo di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 14,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-16",
+  "seme": 2424554114,
+  "mano": [
+   "denari-6",
+   "bastoni-10",
+   "bastoni-1"
+  ],
+  "briscola": "spade-1",
+  "semeBriscola": "spade",
+  "aperta": "bastoni-7",
+  "mazzo": 4,
+  "punti": {
+   "tu": 41,
+   "lui": 37
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-3",
+    "spade-10",
+    "spade-9",
+    "spade-8",
+    "spade-7",
+    "spade-6",
+    "spade-5",
+    "spade-2"
+   ],
+   "carichi": [
+    "bastoni-3",
+    "coppe-1",
+    "coppe-3",
+    "denari-1"
+   ]
+  },
+  "valori": {
+   "bastoni-10": 66.3,
+   "bastoni-1": 72,
+   "denari-6": 54.9
+  },
+  "soluzione": {
+   "carta": "bastoni-1",
+   "testo": "l'asso di bastoni"
+  },
+  "perche": [
+   "Prendi di seme con l'asso di bastoni: la presa vale 11 punti e non spendi briscole.",
+   "In media finisci a 72 punti, contro 66,3 con la seconda scelta, il re di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 5.6,
+  "sicura": 1,
+  "sigma": 78.1,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-17",
+  "seme": 2440389172,
+  "mano": [
+   "spade-9",
+   "spade-3",
+   "spade-1"
+  ],
+  "briscola": "denari-10",
+  "semeBriscola": "denari",
+  "aperta": "coppe-8",
+  "mazzo": 16,
+  "punti": {
+   "tu": 17,
+   "lui": 27
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-3",
+    "denari-8",
+    "denari-7",
+    "denari-6",
+    "denari-5"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3"
+   ]
+  },
+  "valori": {
+   "spade-1": 51.8,
+   "spade-3": 52.8,
+   "spade-9": 58.5
+  },
+  "soluzione": {
+   "carta": "spade-9",
+   "testo": "il cavallo di spade"
+  },
+  "perche": [
+   "Lasci la presa e 5 punti a lui: costa sul momento, ma in media la smazzata rende di più.",
+   "In media finisci a 58,5 punti, contro 52,8 con la seconda scelta, il tre di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 5.7,
+  "sicura": 0.94,
+  "sigma": 34.4,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-18",
+  "seme": 2589188434,
+  "mano": [
+   "coppe-5",
+   "denari-9",
+   "coppe-10"
+  ],
+  "briscola": "spade-3",
+  "semeBriscola": "spade",
+  "aperta": null,
+  "mazzo": 2,
+  "punti": {
+   "tu": 58,
+   "lui": 16
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-1",
+    "spade-10",
+    "spade-9",
+    "spade-8",
+    "spade-7",
+    "spade-6",
+    "spade-5",
+    "spade-4",
+    "spade-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "coppe-1",
+    "coppe-3"
+   ]
+  },
+  "valori": {
+   "denari-9": 90.3,
+   "coppe-10": 68.8,
+   "coppe-5": 65.9
+  },
+  "soluzione": {
+   "carta": "denari-9",
+   "testo": "il cavallo di denari"
+  },
+  "perche": [
+   "Apri con il cavallo di denari: vale solo 3 punti.",
+   "In media finisci a 90,3 punti, contro 68,8 con la seconda scelta, il re di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 21.4,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-19",
+  "seme": 2606908614,
+  "mano": [
+   "spade-7",
+   "spade-1",
+   "coppe-6"
+  ],
+  "briscola": "coppe-4",
+  "semeBriscola": "coppe",
+  "aperta": "spade-2",
+  "mazzo": 6,
+  "punti": {
+   "tu": 46,
+   "lui": 45
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-10",
+    "coppe-9",
+    "coppe-8",
+    "coppe-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "denari-1",
+    "denari-3",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "spade-1": 64.7,
+   "coppe-6": 54.8,
+   "spade-7": 56.5
+  },
+  "soluzione": {
+   "carta": "spade-1",
+   "testo": "l'asso di spade"
+  },
+  "perche": [
+   "Prendi di seme con l'asso di spade: la presa vale 11 punti e non spendi briscole.",
+   "In media finisci a 64,7 punti, contro 56,5 con la seconda scelta, il sette di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 8.2,
+  "sicura": 0.92,
+  "sigma": 50.8,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-20",
+  "seme": 607460349,
+  "mano": [
+   "bastoni-6",
+   "bastoni-3",
+   "bastoni-1"
+  ],
+  "briscola": "spade-2",
+  "semeBriscola": "spade",
+  "aperta": "coppe-4",
+  "mazzo": 4,
+  "punti": {
+   "tu": 48,
+   "lui": 38
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-1",
+    "spade-3",
+    "spade-10",
+    "spade-9",
+    "spade-7",
+    "spade-6",
+    "spade-5",
+    "spade-4"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "bastoni-1": 57.7,
+   "bastoni-3": 58,
+   "bastoni-6": 63.3
+  },
+  "soluzione": {
+   "carta": "bastoni-6",
+   "testo": "il sei di bastoni"
+  },
+  "perche": [
+   "In tavola non c'è niente che valga: lasci la presa con un liscio e tieni in mano l'asso di bastoni e il tre di bastoni.",
+   "In media finisci a 63,3 punti, contro 58 con la seconda scelta, il tre di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 5.3,
+  "sicura": 1,
+  "sigma": 41,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-21",
+  "seme": 592358394,
+  "mano": [
+   "coppe-10",
+   "bastoni-10",
+   "coppe-1"
+  ],
+  "briscola": "spade-6",
+  "semeBriscola": "spade",
+  "aperta": "coppe-6",
+  "mazzo": 2,
+  "punti": {
+   "tu": 35,
+   "lui": 45
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-1",
+    "spade-10",
+    "spade-9",
+    "spade-8",
+    "spade-7",
+    "spade-5",
+    "spade-4",
+    "spade-2"
+   ],
+   "carichi": [
+    "bastoni-3",
+    "coppe-3",
+    "denari-1",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "coppe-10": 46.1,
+   "bastoni-10": 46,
+   "coppe-1": 50.7
+  },
+  "soluzione": {
+   "carta": "coppe-1",
+   "testo": "l'asso di coppe"
+  },
+  "perche": [
+   "Prendi di seme con l'asso di coppe: la presa vale 11 punti e non spendi briscole.",
+   "In media finisci a 50,7 punti, contro 46,1 con la seconda scelta, il re di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 4.6,
+  "sicura": 1,
+  "sigma": 54.2,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-22",
+  "seme": 641434503,
+  "mano": [
+   "spade-6",
+   "coppe-3",
+   "spade-3"
+  ],
+  "briscola": "denari-9",
+  "semeBriscola": "denari",
+  "aperta": "spade-8",
+  "mazzo": 4,
+  "punti": {
+   "tu": 39,
+   "lui": 41
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-3",
+    "denari-8",
+    "denari-7",
+    "denari-6",
+    "denari-5"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "spade-1"
+   ]
+  },
+  "valori": {
+   "coppe-3": 47.8,
+   "spade-3": 63.7,
+   "spade-6": 47.8
+  },
+  "soluzione": {
+   "carta": "spade-3",
+   "testo": "il tre di spade"
+  },
+  "perche": [
+   "Prendi di seme con il tre di spade: la presa vale 12 punti e non spendi briscole.",
+   "In media finisci a 63,7 punti, contro 47,8 con la seconda scelta, il tre di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 15.9,
+  "sicura": 1,
+  "sigma": 69.7,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-23",
+  "seme": 636072345,
+  "mano": [
+   "bastoni-3",
+   "denari-7",
+   "denari-3"
+  ],
+  "briscola": "denari-10",
+  "semeBriscola": "denari",
+  "aperta": "bastoni-2",
+  "mazzo": 12,
+  "punti": {
+   "tu": 52,
+   "lui": 21
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-9",
+    "denari-5",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "coppe-1",
+    "coppe-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-3": 79.7,
+   "bastoni-3": 84.2,
+   "denari-7": 79.4
+  },
+  "soluzione": {
+   "carta": "bastoni-3",
+   "testo": "il tre di bastoni"
+  },
+  "perche": [
+   "Prendi di seme con il tre di bastoni: la presa vale 10 punti e non spendi briscole.",
+   "In media finisci a 84,2 punti, contro 79,7 con la seconda scelta, il tre di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 4.5,
+  "sicura": 0.88,
+  "sigma": 29.1,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-24",
+  "seme": 547052529,
+  "mano": [
+   "bastoni-8",
+   "coppe-2",
+   "coppe-10"
+  ],
+  "briscola": "coppe-8",
+  "semeBriscola": "coppe",
+  "aperta": "spade-2",
+  "mazzo": 2,
+  "punti": {
+   "tu": 44,
+   "lui": 46
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-3",
+    "coppe-9",
+    "coppe-7",
+    "coppe-6",
+    "coppe-5",
+    "coppe-4"
+   ],
+   "carichi": [
+    "bastoni-3",
+    "denari-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "coppe-10": 59.7,
+   "coppe-2": 60.3,
+   "bastoni-8": 72
+  },
+  "soluzione": {
+   "carta": "bastoni-8",
+   "testo": "il fante di bastoni"
+  },
+  "perche": [
+   "Lasci la presa (2 punti a lui): l'ultima carta del mazzo è la briscola girata, il fante di coppe, e così la peschi tu, mentre lui pesca la carta coperta.",
+   "In media finisci a 72 punti, contro 60,3 con la seconda scelta, il due di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 11.7,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-25",
+  "seme": 526714124,
+  "mano": [
+   "denari-6",
+   "bastoni-1",
+   "spade-5"
+  ],
+  "briscola": "spade-1",
+  "semeBriscola": "spade",
+  "aperta": "coppe-8",
+  "mazzo": 4,
+  "punti": {
+   "tu": 48,
+   "lui": 21
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-3",
+    "spade-10",
+    "spade-9",
+    "spade-7",
+    "spade-6",
+    "spade-4",
+    "spade-2"
+   ],
+   "carichi": [
+    "bastoni-3",
+    "denari-1",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "bastoni-1": 63.7,
+   "spade-5": 85.7,
+   "denari-6": 72.4
+  },
+  "soluzione": {
+   "carta": "spade-5",
+   "testo": "il cinque di spade"
+  },
+  "perche": [
+   "Prendi con la briscola: la presa vale 2 punti, e la prossima la apri tu, pescando per primo.",
+   "In media finisci a 85,7 punti, contro 72,4 con la seconda scelta, il sei di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 13.3,
+  "sicura": 0.81,
+  "sigma": 30.5,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-26",
+  "seme": 577989542,
+  "mano": [
+   "denari-10",
+   "denari-1",
+   "bastoni-6"
+  ],
+  "briscola": "bastoni-9",
+  "semeBriscola": "bastoni",
+  "aperta": "coppe-8",
+  "mazzo": 4,
+  "punti": {
+   "tu": 47,
+   "lui": 49
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-3",
+    "bastoni-10",
+    "bastoni-8",
+    "bastoni-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "denari-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "bastoni-6": 55.3,
+   "denari-1": 50.4,
+   "denari-10": 50.4
+  },
+  "soluzione": {
+   "carta": "bastoni-6",
+   "testo": "il sei di bastoni"
+  },
+  "perche": [
+   "Prendi con la briscola: la presa vale 2 punti, e la prossima la apri tu, pescando per primo.",
+   "In media finisci a 55,3 punti, contro 50,4 con la seconda scelta, l'asso di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 4.9,
+  "sicura": 1,
+  "sigma": 78,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-27",
+  "seme": 559745717,
+  "mano": [
+   "bastoni-8",
+   "bastoni-3",
+   "coppe-1"
+  ],
+  "briscola": "denari-6",
+  "semeBriscola": "denari",
+  "aperta": null,
+  "mazzo": 0,
+  "punti": {
+   "tu": 51,
+   "lui": 43
+  },
+  "lui": [
+   "coppe-9",
+   "denari-5",
+   "denari-6"
+  ],
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-3",
+    "denari-10",
+    "denari-9",
+    "denari-8",
+    "denari-7",
+    "denari-4",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "coppe-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "bastoni-8": 56,
+   "coppe-1": 51,
+   "bastoni-3": 64
+  },
+  "soluzione": {
+   "carta": "bastoni-3",
+   "testo": "il tre di bastoni"
+  },
+  "perche": [
+   "A mazzo finito le carte si contano. Apri col carico, il tre di bastoni: lui può prenderlo (con il cinque di denari o il sei di denari), ma contando le ultime prese è comunque la giocata che rende di più.",
+   "Contato fino all'ultima presa: finisci a 64 punti, contro 56 con il fante di bastoni."
+  ],
+  "scarto": 8,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1
+ },
+ {
+  "giorno": "2026-12-28",
+  "seme": 473553584,
+  "mano": [
+   "spade-8",
+   "spade-3",
+   "bastoni-1"
+  ],
+  "briscola": "coppe-10",
+  "semeBriscola": "coppe",
+  "aperta": "denari-9",
+  "mazzo": 6,
+  "punti": {
+   "tu": 20,
+   "lui": 26
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-9",
+    "coppe-8",
+    "coppe-7",
+    "coppe-6",
+    "coppe-5",
+    "coppe-4",
+    "coppe-2"
+   ],
+   "carichi": [
+    "bastoni-3",
+    "spade-1"
+   ]
+  },
+  "valori": {
+   "spade-3": 51,
+   "spade-8": 56.2,
+   "bastoni-1": 50.4
+  },
+  "soluzione": {
+   "carta": "spade-8",
+   "testo": "il fante di spade"
+  },
+  "perche": [
+   "Lasci la presa e 5 punti a lui: costa sul momento, ma in media la smazzata rende di più.",
+   "In media finisci a 56,2 punti, contro 51 con la seconda scelta, il tre di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 5.1,
+  "sicura": 0.9,
+  "sigma": 39.4,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-29",
+  "seme": 473846792,
+  "mano": [
+   "bastoni-3",
+   "spade-1",
+   "coppe-6"
+  ],
+  "briscola": "coppe-1",
+  "semeBriscola": "coppe",
+  "aperta": "denari-2",
+  "mazzo": 4,
+  "punti": {
+   "tu": 41,
+   "lui": 28
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-3",
+    "coppe-10",
+    "coppe-9",
+    "coppe-8",
+    "coppe-5",
+    "coppe-4",
+    "coppe-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "denari-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "bastoni-3": 56.3,
+   "spade-1": 53.6,
+   "coppe-6": 72
+  },
+  "soluzione": {
+   "carta": "coppe-6",
+   "testo": "il sei di coppe"
+  },
+  "perche": [
+   "Prendi con una briscola piccola: la presa non vale punti, ma apri tu la prossima e peschi per primo.",
+   "In media finisci a 72 punti, contro 56,3 con la seconda scelta, il tre di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 15.7,
+  "sicura": 0.89,
+  "sigma": 46.7,
+  "prove": 1500
+ },
+ {
+  "giorno": "2026-12-30",
+  "seme": 506647540,
+  "mano": [
+   "spade-9",
+   "spade-3",
+   "denari-8"
+  ],
+  "briscola": "denari-8",
+  "semeBriscola": "denari",
+  "aperta": "spade-10",
+  "mazzo": 0,
+  "punti": {
+   "tu": 38,
+   "lui": 50
+  },
+  "lui": [
+   "bastoni-3",
+   "denari-9"
+  ],
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-3",
+    "denari-10",
+    "denari-7",
+    "denari-6",
+    "denari-5",
+    "denari-4",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "coppe-1",
+    "coppe-3",
+    "spade-1"
+   ]
+  },
+  "valori": {
+   "spade-3": 64,
+   "spade-9": 50,
+   "denari-8": 44
+  },
+  "soluzione": {
+   "carta": "spade-3",
+   "testo": "il tre di spade"
+  },
+  "perche": [
+   "A mazzo finito le carte si contano. Prendi di seme con il tre di spade: la presa vale 14 punti e non spendi briscole.",
+   "Contato fino all'ultima presa: finisci a 64 punti, contro 50 con il cavallo di spade."
+  ],
+  "scarto": 14,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1
+ },
+ {
+  "giorno": "2026-12-31",
+  "seme": 523006243,
+  "mano": [
+   "bastoni-6",
+   "denari-3",
+   "denari-1"
+  ],
+  "briscola": "coppe-7",
+  "semeBriscola": "coppe",
+  "aperta": "spade-4",
+  "mazzo": 18,
+  "punti": {
+   "tu": 20,
+   "lui": 23
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-3",
+    "coppe-10",
+    "coppe-9",
+    "coppe-6",
+    "coppe-5",
+    "coppe-4"
+   ],
+   "carichi": [
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-3": 57.1,
+   "denari-1": 56.1,
+   "bastoni-6": 64.7
+  },
+  "soluzione": {
+   "carta": "bastoni-6",
+   "testo": "il sei di bastoni"
+  },
+  "perche": [
+   "In tavola non c'è niente che valga: lasci la presa con un liscio e tieni in mano l'asso di denari e il tre di denari.",
+   "In media finisci a 64,7 punti, contro 57,1 con la seconda scelta, il tre di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 7.5,
+  "sicura": 0.83,
+  "sigma": 24.1,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-01",
+  "seme": 2555066064,
+  "mano": [
+   "coppe-6",
+   "denari-3",
+   "bastoni-3"
+  ],
+  "briscola": "bastoni-9",
+  "semeBriscola": "bastoni",
+  "aperta": "denari-7",
+  "mazzo": 4,
+  "punti": {
+   "tu": 40,
+   "lui": 51
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-10",
+    "bastoni-8",
+    "bastoni-7",
+    "bastoni-6",
+    "bastoni-5",
+    "bastoni-4",
+    "bastoni-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "denari-1",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-3": 63.6,
+   "bastoni-3": 54.2,
+   "coppe-6": 54.2
+  },
+  "soluzione": {
+   "carta": "denari-3",
+   "testo": "il tre di denari"
+  },
+  "perche": [
+   "Prendi di seme con il tre di denari: la presa vale 10 punti e non spendi briscole.",
+   "In media finisci a 63,6 punti, contro 54,2 con la seconda scelta, il tre di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 9.4,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-02",
+  "seme": 2494574494,
+  "mano": [
+   "coppe-5",
+   "denari-8",
+   "spade-1"
+  ],
+  "briscola": "bastoni-6",
+  "semeBriscola": "bastoni",
+  "aperta": "spade-7",
+  "mazzo": 8,
+  "punti": {
+   "tu": 42,
+   "lui": 55
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-3",
+    "bastoni-9",
+    "bastoni-5",
+    "bastoni-4"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "denari-1",
+    "denari-3",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-8": 50.5,
+   "spade-1": 58.6,
+   "coppe-5": 51.4
+  },
+  "soluzione": {
+   "carta": "spade-1",
+   "testo": "l'asso di spade"
+  },
+  "perche": [
+   "Prendi di seme con l'asso di spade: la presa vale 11 punti e non spendi briscole.",
+   "In media finisci a 58,6 punti, contro 51,4 con la seconda scelta, il cinque di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 7.2,
+  "sicura": 0.85,
+  "sigma": 43.8,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-03",
+  "seme": 2511352113,
+  "mano": [
+   "bastoni-8",
+   "denari-5",
+   "denari-3"
+  ],
+  "briscola": "denari-5",
+  "semeBriscola": "denari",
+  "aperta": "bastoni-4",
+  "mazzo": 0,
+  "punti": {
+   "tu": 39,
+   "lui": 55
+  },
+  "lui": [
+   "bastoni-9",
+   "spade-1"
+  ],
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-10",
+    "denari-9",
+    "denari-8",
+    "denari-7",
+    "denari-6",
+    "denari-4",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "coppe-1",
+    "coppe-3",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-3": 60,
+   "bastoni-8": 65,
+   "denari-5": 60
+  },
+  "soluzione": {
+   "carta": "bastoni-8",
+   "testo": "il fante di bastoni"
+  },
+  "perche": [
+   "A mazzo finito le carte si contano. Prendi di seme con il fante di bastoni: la presa vale 2 punti e non spendi briscole.",
+   "Contato fino all'ultima presa: finisci a 65 punti, contro 60 con il tre di denari."
+  ],
+  "scarto": 5,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1
+ },
+ {
+  "giorno": "2027-01-04",
+  "seme": 2459971966,
+  "mano": [
+   "bastoni-10",
+   "bastoni-1",
+   "spade-7"
+  ],
+  "briscola": "spade-1",
+  "semeBriscola": "spade",
+  "aperta": "spade-6",
+  "mazzo": 4,
+  "punti": {
+   "tu": 27,
+   "lui": 26
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-10",
+    "spade-9",
+    "spade-8",
+    "spade-5",
+    "spade-4",
+    "spade-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "bastoni-1": 43.2,
+   "bastoni-10": 54.4,
+   "spade-7": 69
+  },
+  "soluzione": {
+   "carta": "spade-7",
+   "testo": "il sette di spade"
+  },
+  "perche": [
+   "Briscola più alta della sua: la presa non vale punti, ma apri tu la prossima e peschi per primo.",
+   "In media finisci a 69 punti, contro 54,4 con la seconda scelta, il re di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 14.6,
+  "sicura": 0.8,
+  "sigma": 27.8,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-05",
+  "seme": 2477273230,
+  "mano": [
+   "coppe-4",
+   "spade-3",
+   "denari-2"
+  ],
+  "briscola": "denari-1",
+  "semeBriscola": "denari",
+  "aperta": "coppe-8",
+  "mazzo": 4,
+  "punti": {
+   "tu": 22,
+   "lui": 58
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-3",
+    "denari-10",
+    "denari-8",
+    "denari-7",
+    "denari-6",
+    "denari-5",
+    "denari-4"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "coppe-1",
+    "coppe-3"
+   ]
+  },
+  "valori": {
+   "spade-3": 27.4,
+   "denari-2": 51.6,
+   "coppe-4": 29.9
+  },
+  "soluzione": {
+   "carta": "denari-2",
+   "testo": "il due di denari"
+  },
+  "perche": [
+   "Prendi con la briscola: la presa vale 2 punti, e la prossima la apri tu, pescando per primo.",
+   "In media finisci a 51,6 punti, contro 29,9 con la seconda scelta, il quattro di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 21.8,
+  "sicura": 0.92,
+  "sigma": 64.5,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-06",
+  "seme": 2426311999,
+  "mano": [
+   "spade-9",
+   "bastoni-1",
+   "denari-5"
+  ],
+  "briscola": "denari-3",
+  "semeBriscola": "denari",
+  "aperta": null,
+  "mazzo": 2,
+  "punti": {
+   "tu": 46,
+   "lui": 36
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-10",
+    "denari-9",
+    "denari-8",
+    "denari-6",
+    "denari-4",
+    "denari-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-5": 61.8,
+   "bastoni-1": 66.3,
+   "spade-9": 78.1
+  },
+  "soluzione": {
+   "carta": "spade-9",
+   "testo": "il cavallo di spade"
+  },
+  "perche": [
+   "Apri con il cavallo di spade: vale solo 3 punti e tieni in mano il cinque di denari e l'asso di bastoni.",
+   "In media finisci a 78,1 punti, contro 66,3 con la seconda scelta, l'asso di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 11.8,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-07",
+  "seme": 2442775431,
+  "mano": [
+   "denari-7",
+   "spade-10",
+   "bastoni-3"
+  ],
+  "briscola": "coppe-1",
+  "semeBriscola": "coppe",
+  "aperta": "spade-4",
+  "mazzo": 6,
+  "punti": {
+   "tu": 37,
+   "lui": 29
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-3",
+    "coppe-9",
+    "coppe-8",
+    "coppe-7",
+    "coppe-5",
+    "coppe-4",
+    "coppe-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "spade-10": 58.4,
+   "bastoni-3": 60.7,
+   "denari-7": 71.6
+  },
+  "soluzione": {
+   "carta": "denari-7",
+   "testo": "il sette di denari"
+  },
+  "perche": [
+   "In tavola non c'è niente che valga: lasci la presa con un liscio e tieni in mano il tre di bastoni.",
+   "In media finisci a 71,6 punti, contro 60,7 con la seconda scelta, il tre di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 10.9,
+  "sicura": 0.8,
+  "sigma": 33.4,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-08",
+  "seme": 2663921619,
+  "mano": [
+   "spade-6",
+   "spade-7",
+   "spade-10"
+  ],
+  "briscola": "spade-3",
+  "semeBriscola": "spade",
+  "aperta": null,
+  "mazzo": 4,
+  "punti": {
+   "tu": 36,
+   "lui": 51
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-1",
+    "spade-8",
+    "spade-5",
+    "spade-4",
+    "spade-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "coppe-3",
+    "denari-1",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "spade-7": 51.8,
+   "spade-6": 51.8,
+   "spade-10": 58.3
+  },
+  "soluzione": {
+   "carta": "spade-10",
+   "testo": "il re di spade"
+  },
+  "perche": [
+   "Apri di briscola con il re di spade, che vale 4 punti: in media è la giocata che rende di più.",
+   "In media finisci a 58,3 punti, contro 51,8 con la seconda scelta, il sette di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 6.5,
+  "sicura": 0.81,
+  "sigma": 28.6,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-09",
+  "seme": 2678604658,
+  "mano": [
+   "denari-9",
+   "coppe-5",
+   "coppe-9"
+  ],
+  "briscola": "coppe-5",
+  "semeBriscola": "coppe",
+  "aperta": "coppe-2",
+  "mazzo": 0,
+  "punti": {
+   "tu": 56,
+   "lui": 48
+  },
+  "lui": [
+   "denari-3",
+   "coppe-6"
+  ],
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-3",
+    "coppe-10",
+    "coppe-8",
+    "coppe-7",
+    "coppe-4"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "denari-1",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "coppe-9": 59,
+   "denari-9": 69,
+   "coppe-5": 59
+  },
+  "soluzione": {
+   "carta": "denari-9",
+   "testo": "il cavallo di denari"
+  },
+  "perche": [
+   "A mazzo finito le carte si contano. Lasci la presa e 3 punti a lui: costa sul momento, ma contando le ultime prese la smazzata rende di più.",
+   "Contato fino all'ultima presa: finisci a 69 punti, contro 59 con il cavallo di coppe."
+  ],
+  "scarto": 10,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1
+ },
+ {
+  "giorno": "2027-01-10",
+  "seme": 2627057419,
+  "mano": [
+   "denari-2",
+   "coppe-10",
+   "denari-1"
+  ],
+  "briscola": "spade-5",
+  "semeBriscola": "spade",
+  "aperta": "bastoni-2",
+  "mazzo": 6,
+  "punti": {
+   "tu": 29,
+   "lui": 44
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "spade-1",
+    "spade-3",
+    "spade-8",
+    "spade-7",
+    "spade-6",
+    "spade-4"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "denari-3"
+   ]
+  },
+  "valori": {
+   "coppe-10": 49.9,
+   "denari-1": 43.7,
+   "denari-2": 43.9
+  },
+  "soluzione": {
+   "carta": "coppe-10",
+   "testo": "il re di coppe"
+  },
+  "perche": [
+   "Lasci la presa e 4 punti a lui: costa sul momento, ma in media la smazzata rende di più.",
+   "In media finisci a 49,9 punti, contro 43,9 con la seconda scelta, il due di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 6,
+  "sicura": 1,
+  "sigma": 27,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-11",
+  "seme": 2611955464,
+  "mano": [
+   "coppe-8",
+   "coppe-10",
+   "bastoni-7"
+  ],
+  "briscola": "bastoni-3",
+  "semeBriscola": "bastoni",
+  "aperta": "denari-10",
+  "mazzo": 8,
+  "punti": {
+   "tu": 36,
+   "lui": 45
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-10",
+    "bastoni-6",
+    "bastoni-5",
+    "bastoni-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "denari-1",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "coppe-10": 49.7,
+   "bastoni-7": 59.9,
+   "coppe-8": 51
+  },
+  "soluzione": {
+   "carta": "bastoni-7",
+   "testo": "il sette di bastoni"
+  },
+  "perche": [
+   "Prendi con la briscola: la presa vale 4 punti, e la prossima la apri tu, pescando per primo.",
+   "In media finisci a 59,9 punti, contro 51 con la seconda scelta, il fante di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 8.8,
+  "sicura": 0.82,
+  "sigma": 31.7,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-12",
+  "seme": 2660717386,
+  "mano": [
+   "denari-10",
+   "spade-1",
+   "coppe-10"
+  ],
+  "briscola": "coppe-10",
+  "semeBriscola": "coppe",
+  "aperta": "spade-2",
+  "mazzo": 0,
+  "punti": {
+   "tu": 51,
+   "lui": 48
+  },
+  "lui": [
+   "coppe-5",
+   "coppe-8"
+  ],
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-3",
+    "coppe-9",
+    "coppe-7",
+    "coppe-6",
+    "coppe-4",
+    "coppe-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "denari-1",
+    "denari-3",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "spade-1": 66,
+   "denari-10": 57,
+   "coppe-10": 55
+  },
+  "soluzione": {
+   "carta": "spade-1",
+   "testo": "l'asso di spade"
+  },
+  "perche": [
+   "A mazzo finito le carte si contano. Prendi di seme con l'asso di spade: la presa vale 11 punti e non spendi briscole.",
+   "Contato fino all'ultima presa: finisci a 66 punti, contro 57 con il re di denari."
+  ],
+  "scarto": 9,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1
+ },
+ {
+  "giorno": "2027-01-13",
+  "seme": 2647081637,
+  "mano": [
+   "spade-10",
+   "coppe-2",
+   "coppe-3"
+  ],
+  "briscola": "coppe-6",
+  "semeBriscola": "coppe",
+  "aperta": "spade-5",
+  "mazzo": 6,
+  "punti": {
+   "tu": 37,
+   "lui": 32
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-10",
+    "coppe-9",
+    "coppe-8",
+    "coppe-7",
+    "coppe-5"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "denari-1"
+   ]
+  },
+  "valori": {
+   "spade-10": 70.1,
+   "coppe-2": 62.7,
+   "coppe-3": 64.2
+  },
+  "soluzione": {
+   "carta": "spade-10",
+   "testo": "il re di spade"
+  },
+  "perche": [
+   "Prendi di seme con il re di spade: la presa vale 4 punti e non spendi briscole.",
+   "In media finisci a 70,1 punti, contro 64,2 con la seconda scelta, il tre di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 5.9,
+  "sicura": 0.93,
+  "sigma": 31,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-14",
+  "seme": 2694691540,
+  "mano": [
+   "denari-3",
+   "coppe-4",
+   "coppe-1"
+  ],
+  "briscola": "coppe-7",
+  "semeBriscola": "coppe",
+  "aperta": "denari-5",
+  "mazzo": 12,
+  "punti": {
+   "tu": 35,
+   "lui": 6
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-10",
+    "coppe-8",
+    "coppe-5"
+   ],
+   "carichi": [
+    "bastoni-3",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-3": 84.6,
+   "coppe-1": 77,
+   "coppe-4": 75.9
+  },
+  "soluzione": {
+   "carta": "denari-3",
+   "testo": "il tre di denari"
+  },
+  "perche": [
+   "Prendi di seme con il tre di denari: la presa vale 10 punti e non spendi briscole.",
+   "In media finisci a 84,6 punti, contro 77 con la seconda scelta, l'asso di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 7.7,
+  "sicura": 0.85,
+  "sigma": 27.1,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-15",
+  "seme": 2677913921,
+  "mano": [
+   "bastoni-8",
+   "bastoni-3",
+   "denari-1"
+  ],
+  "briscola": "denari-9",
+  "semeBriscola": "denari",
+  "aperta": "bastoni-6",
+  "mazzo": 2,
+  "punti": {
+   "tu": 42,
+   "lui": 46
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-3",
+    "denari-10",
+    "denari-8",
+    "denari-7",
+    "denari-6",
+    "denari-5",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "coppe-1",
+    "coppe-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-1": 55.7,
+   "bastoni-3": 67,
+   "bastoni-8": 59
+  },
+  "soluzione": {
+   "carta": "bastoni-3",
+   "testo": "il tre di bastoni"
+  },
+  "perche": [
+   "Prendi di seme con il tre di bastoni: la presa vale 10 punti e non spendi briscole.",
+   "In media finisci a 67 punti, contro 59 con la seconda scelta, il fante di bastoni (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 8,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-16",
+  "seme": 2728037320,
+  "mano": [
+   "spade-7",
+   "coppe-9",
+   "coppe-1"
+  ],
+  "briscola": "bastoni-10",
+  "semeBriscola": "bastoni",
+  "aperta": "bastoni-6",
+  "mazzo": 8,
+  "punti": {
+   "tu": 37,
+   "lui": 31
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-3",
+    "bastoni-9",
+    "bastoni-8",
+    "bastoni-7",
+    "bastoni-5"
+   ],
+   "carichi": [
+    "coppe-3",
+    "denari-1"
+   ]
+  },
+  "valori": {
+   "coppe-9": 61.2,
+   "coppe-1": 55.8,
+   "spade-7": 65.6
+  },
+  "soluzione": {
+   "carta": "spade-7",
+   "testo": "il sette di spade"
+  },
+  "perche": [
+   "In tavola non c'è niente che valga: lasci la presa con un liscio e tieni in mano l'asso di coppe.",
+   "In media finisci a 65,6 punti, contro 61,2 con la seconda scelta, il cavallo di coppe (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 4.4,
+  "sicura": 0.89,
+  "sigma": 16.1,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-17",
+  "seme": 2711259701,
+  "mano": [
+   "spade-3",
+   "denari-10",
+   "denari-3"
+  ],
+  "briscola": "denari-5",
+  "semeBriscola": "denari",
+  "aperta": "spade-5",
+  "mazzo": 8,
+  "punti": {
+   "tu": 40,
+   "lui": 42
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-9",
+    "denari-8",
+    "denari-7",
+    "denari-4",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "coppe-1",
+    "coppe-3",
+    "spade-1"
+   ]
+  },
+  "valori": {
+   "denari-10": 68,
+   "spade-3": 72.6,
+   "denari-3": 68
+  },
+  "soluzione": {
+   "carta": "spade-3",
+   "testo": "il tre di spade"
+  },
+  "perche": [
+   "Prendi di seme con il tre di spade: la presa vale 10 punti e non spendi briscole.",
+   "In media finisci a 72,6 punti, contro 68 con la seconda scelta, il re di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 4.6,
+  "sicura": 1,
+  "sigma": 32.8,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-18",
+  "seme": 2497130356,
+  "mano": [
+   "coppe-6",
+   "denari-6",
+   "denari-8"
+  ],
+  "briscola": "denari-1",
+  "semeBriscola": "denari",
+  "aperta": "bastoni-8",
+  "mazzo": 2,
+  "punti": {
+   "tu": 51,
+   "lui": 33
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-3",
+    "denari-10",
+    "denari-9",
+    "denari-7",
+    "denari-5",
+    "denari-4",
+    "denari-2"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "spade-1",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "denari-6": 64.2,
+   "denari-8": 64.8,
+   "coppe-6": 85
+  },
+  "soluzione": {
+   "carta": "coppe-6",
+   "testo": "il sei di coppe"
+  },
+  "perche": [
+   "Lasci la presa (2 punti a lui): l'ultima carta del mazzo è la briscola girata, l'asso di denari, e così la peschi tu, mentre lui pesca la carta coperta.",
+   "In media finisci a 85 punti, contro 64,8 con la seconda scelta, il fante di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 20.2,
+  "sicura": 1,
+  "sigma": 90,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-19",
+  "seme": 2478362886,
+  "mano": [
+   "spade-10",
+   "denari-10",
+   "spade-1"
+  ],
+  "briscola": "coppe-4",
+  "semeBriscola": "coppe",
+  "aperta": "spade-2",
+  "mazzo": 4,
+  "punti": {
+   "tu": 45,
+   "lui": 45
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "coppe-1",
+    "coppe-3",
+    "coppe-10",
+    "coppe-9",
+    "coppe-8",
+    "coppe-5",
+    "coppe-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "denari-3",
+    "spade-3"
+   ]
+  },
+  "valori": {
+   "spade-1": 64.8,
+   "spade-10": 55.3,
+   "denari-10": 53.6
+  },
+  "soluzione": {
+   "carta": "spade-1",
+   "testo": "l'asso di spade"
+  },
+  "perche": [
+   "Prendi di seme con l'asso di spade: la presa vale 11 punti e non spendi briscole.",
+   "In media finisci a 64,8 punti, contro 55,3 con la seconda scelta, il re di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 9.5,
+  "sicura": 1,
+  "sigma": 55.9,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-20",
+  "seme": 186195183,
+  "mano": [
+   "spade-6",
+   "denari-3",
+   "spade-3"
+  ],
+  "briscola": "bastoni-10",
+  "semeBriscola": "bastoni",
+  "aperta": "coppe-2",
+  "mazzo": 14,
+  "punti": {
+   "tu": 47,
+   "lui": 24
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "bastoni-1",
+    "bastoni-9",
+    "bastoni-7",
+    "bastoni-4"
+   ],
+   "carichi": [
+    "coppe-1",
+    "coppe-3",
+    "denari-1",
+    "spade-1"
+   ]
+  },
+  "valori": {
+   "denari-3": 69.6,
+   "spade-3": 70.4,
+   "spade-6": 78.8
+  },
+  "soluzione": {
+   "carta": "spade-6",
+   "testo": "il sei di spade"
+  },
+  "perche": [
+   "In tavola non c'è niente che valga: lasci la presa con un liscio e tieni in mano il tre di spade e il tre di denari.",
+   "In media finisci a 78,8 punti, contro 70,4 con la seconda scelta, il tre di spade (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 8.4,
+  "sicura": 0.88,
+  "sigma": 52.8,
+  "prove": 1500
+ },
+ {
+  "giorno": "2027-01-21",
+  "seme": 197526894,
+  "mano": [
+   "spade-3",
+   "spade-1",
+   "bastoni-1"
+  ],
+  "briscola": "bastoni-1",
+  "semeBriscola": "bastoni",
+  "aperta": "coppe-3",
+  "mazzo": 0,
+  "punti": {
+   "tu": 15,
+   "lui": 42
+  },
+  "lui": [
+   "denari-3",
+   "denari-1"
+  ],
+  "uscite": {
+   "briscole": [
+    "bastoni-3",
+    "bastoni-10",
+    "bastoni-9",
+    "bastoni-8",
+    "bastoni-7",
+    "bastoni-6",
+    "bastoni-5",
+    "bastoni-4",
+    "bastoni-2"
+   ],
+   "carichi": [
+    "coppe-1"
+   ]
+  },
+  "valori": {
+   "spade-1": 57,
+   "spade-3": 58,
+   "bastoni-1": 78
+  },
+  "soluzione": {
+   "carta": "bastoni-1",
+   "testo": "l'asso di bastoni"
+  },
+  "perche": [
+   "A mazzo finito le carte si contano. Il tre di coppe è un carico: lo prendi con la briscola, e la presa vale 21 punti.",
+   "Contato fino all'ultima presa: finisci a 78 punti, contro 58 con il tre di spade."
+  ],
+  "scarto": 20,
+  "sicura": 1,
+  "sigma": 99,
+  "prove": 1
+ },
+ {
+  "giorno": "2027-01-22",
+  "seme": 227605096,
+  "mano": [
+   "bastoni-4",
+   "coppe-3",
+   "denari-9"
+  ],
+  "briscola": "denari-8",
+  "semeBriscola": "denari",
+  "aperta": "coppe-7",
+  "mazzo": 4,
+  "punti": {
+   "tu": 26,
+   "lui": 48
+  },
+  "lui": null,
+  "uscite": {
+   "briscole": [
+    "denari-1",
+    "denari-10",
+    "denari-7",
+    "denari-6",
+    "denari-5",
+    "denari-4",
+    "denari-2"
+   ],
+   "carichi": [
+    "bastoni-1",
+    "bastoni-3",
+    "spade-1"
+   ]
+  },
+  "valori": {
+   "coppe-3": 58.3,
+   "denari-9": 52.2,
+   "bastoni-4": 47.3
+  },
+  "soluzione": {
+   "carta": "coppe-3",
+   "testo": "il tre di coppe"
+  },
+  "perche": [
+   "Prendi di seme con il tre di coppe: la presa vale 10 punti e non spendi briscole.",
+   "In media finisci a 58,3 punti, contro 52,2 con la seconda scelta, il cavallo di denari (1500 smazzate giocate dal motore)."
+  ],
+  "scarto": 6.1,
+  "sicura": 0.88,
+  "sigma": 44.8,
+  "prove": 1500
+ }
+]
