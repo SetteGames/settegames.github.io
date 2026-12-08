@@ -104,8 +104,8 @@
   <section>
     <h2>Come si conta</h2>
     <p>Per ogni seme vale la carta migliore: <strong>7 = 21, 6 = 18, asso = 16, 5 = 15, 4 = 14, 3 = 13, 2 = 12,
-    figure = 10</strong>. Si sommano i quattro semi; un seme che manca vale zero. Vince la primiera chi fa di più, e
-    a pari punti non la prende nessuno. Tutto il resto del conto è in <a href="../punteggio/">il punteggio</a>.</p>
+    figure = 10</strong>. Si sommano i quattro semi. In Settebello serve almeno una carta per seme: chi non li ha tutti e quattro
+    non fa la primiera. Vince la primiera chi li ha tutti e fa di più; se mancano a tutti e due, o a pari punti, non la prende nessuno. Tutto il resto del conto è in <a href="../punteggio/">il punteggio</a>.</p>
   </section>
 
   <aside class="gioca">
@@ -167,10 +167,10 @@ for (const seme of SEMI) {
 }
 const tot = document.getElementById('totale'), det = document.getElementById('dettaglio');
 function mostra() {
-  const { totale, migliore } = primiera([...scelte]);
+  const { totale, migliore, completa } = primiera([...scelte]);
   tot.textContent = totale;
   const parti = SEMI.map((s) => migliore[s] ? `${s}: ${nomeCarta(migliore[s].id).toLowerCase()} (${migliore[s].valore})` : `${s}: nessuna (0)`);
-  det.textContent = scelte.size ? parti.join(' · ') : 'Tocca le carte che hai preso.';
+  det.textContent = scelte.size ? (completa ? '' : 'Manca un seme: niente primiera. ') + parti.join(' · ') : 'Tocca le carte che hai preso.';
 }
 document.getElementById('azzera').addEventListener('click', () => {
   scelte.clear(); radice.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', 'false')); mostra();

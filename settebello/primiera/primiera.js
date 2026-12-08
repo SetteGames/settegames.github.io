@@ -6,7 +6,8 @@
  * il calcolatore del sito non può dire una cosa e il gioco un'altra.
  *
  * Per ogni seme si tiene la carta che vale di più; si sommano i quattro semi.
- * Un seme che manca vale zero.
+ * La primiera la fa solo chi ha almeno una carta di ognuno dei quattro semi
+ * (`completa`): chi ne ha meno non la fa [G-35-bis]. Il totale resta la somma.
  */
 export const VALORI = { 7: 21, 6: 18, 1: 16, 5: 15, 4: 14, 3: 13, 2: 12, 8: 10, 9: 10, 10: 10 };
 
@@ -19,5 +20,5 @@ export function primiera(carte) {
     if (valore > (migliore[seme]?.valore ?? 0)) migliore[seme] = { id, valore };
   }
   const totale = Object.values(migliore).reduce((a, m) => a + m.valore, 0);
-  return { totale, migliore };
+  return { totale, migliore, completa: Object.keys(migliore).length === 4 };
 }
