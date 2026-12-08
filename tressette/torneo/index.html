@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Torneo di Tressette: locandina, regolamento e tabellone</title>
+<meta name="description" content="Organizzi un torneo di Tressette al bar, in parrocchia o al circolo? Fai la locandina, il regolamento e il tabellone dal telefono e mandali nel gruppo WhatsApp. Gratis, senza iscriversi.">
+<link rel="canonical" href="https://settegames.com/tressette/torneo/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="SetteGames">
+<meta property="og:title" content="Torneo di Tressette">
+<meta property="og:description" content="Locandina, regolamento e tabellone da mandare nel gruppo.">
+<meta property="og:url" content="https://settegames.com/tressette/torneo/">
+<meta property="og:image" content="https://settegames.com/tressette/img/anteprima.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6836715004">
+<!-- Chi apre il link di un tabellone (#t=…) o «Allenati» (#allenati) vede solo quello. -->
+<script>(function(h){var c=document.documentElement.classList;if(h.indexOf('#t=')===0)c.add('ospite');else if(h==='#allenati')c.add('allenati')})(location.hash)</script>
+<!--sg:testa-->
+<link rel="stylesheet" href="/pop.css">
+<link rel="icon" type="image/svg+xml" href="/img/sette-piccolo.svg">
+<!--/sg:testa-->
+<link rel="stylesheet" href="../../stile.css">
+<link rel="stylesheet" href="/settebello/guide.css">
+<!-- tressette.css porta --entra e l'animazione «data»; torneo.css è lo stesso di Scopa e Briscola. -->
+<link rel="stylesheet" href="/tressette/tressette.css">
+<link rel="stylesheet" href="/briscola/torneo/torneo.css?v=2">
+<!-- I colori del Tressette sopra a quelli del kit: blu al posto del rosso, rosso al posto del verde nel selettore del colore. -->
+<style>
+:root { --rosso-t: #0b3fb0; }
+.tela { background: #0b3fb0; }
+.tinte label:nth-of-type(2) span::before { background: #b3200c; }
+body[data-formato="coppie"] .regole li.solo-soli { display: none !important; }
+body[data-formato="coppie"] .solo-soli { display: none; }
+.gioca .iphone { flex: 1 1 100%; font-size: 0.9375rem; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "SetteGames", "item": "https://settegames.com/"}, {"@type": "ListItem", "position": 2, "name": "Tresette Online", "item": "https://settegames.com/tressette/"}, {"@type": "ListItem", "position": 3, "name": "Torneo di Tressette", "item": "https://settegames.com/tressette/torneo/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quanti giocatori servono per un torneo di Tressette?", "acceptedAnswer": {"@type": "Answer", "text": "Da 2 a 32, singoli o in coppia. Il Tressette si gioca di solito in quattro, due contro due, quindi le coppie sono il formato più comune. Con 8 o 16 il tabellone viene pieno, ma funziona con qualunque numero."}}, {"@type": "Question", "name": "Si può fare un torneo di Tressette a coppie?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, è il modo più usato. Ogni sfida è un tavolo da quattro: due coppie, il compagno seduto di fronte, dieci carte a testa. Nel kit scegli «A coppie» e il tabellone conta le coppie."}}, {"@type": "Question", "name": "E se siamo dispari?", "acceptedAnswer": {"@type": "Answer", "text": "Qualcuno riposa al primo turno ed entra al secondo. Chi riposa lo decide il sorteggio."}}, {"@type": "Question", "name": "Quanti mazzi e quanti tavoli servono?", "acceptedAnswer": {"@type": "Answer", "text": "Un mazzo da 40 e un tavolo per ogni sfida del primo turno. Con 8 coppie: 4 tavoli e 4 mazzi."}}, {"@type": "Question", "name": "A quanti punti si gioca?", "acceptedAnswer": {"@type": "Answer", "text": "Come nell'app: a 31 punti in quattro, a 21 punti in due. Con poco tempo si può giocare una mano sola. Da casa a casa cambia: decidete prima e scrivetelo nel gruppo."}}, {"@type": "Question", "name": "Quanto dura un torneo di Tressette?", "acceptedAnswer": {"@type": "Answer", "text": "Conta una decina di minuti a mano. A 31 punti, in quattro, servono di solito quattro o cinque mani; a 21, in due, tre o quattro; con una mano sola basta una decina di minuti a turno. Con 8 coppie i turni sono 3, con 16 sono 4. Sono stime: dipende da quanto si chiacchiera."}}, {"@type": "Question", "name": "Si possono usare gli accusi al torneo?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, sono nel regolamento del kit: napoletana e buongioco si dicono dopo la prima presa. Se vuoi un torneo senza, scrivilo nel gruppo prima di cominciare."}}, {"@type": "Question", "name": "Servono permessi?", "acceptedAnswer": {"@type": "Answer", "text": "Se chiedi una quota o metti dei premi, senti prima il Comune o la tua associazione."}}, {"@type": "Question", "name": "Dove finiscono i nomi che scrivo?", "acceptedAnswer": {"@type": "Answer", "text": "Restano nel tuo telefono e nel link che mandi tu. A noi non arriva niente."}}]}</script>
+<!-- ?v= sale quando i file cambiano insieme: mai la pagina nuova coi pezzi vecchi in memoria. -->
+<script type="module" src="torneo.js?v=1"></script>
+</head>
+<body class="pagina torneo" data-formato="coppie">
+<!--sg:testata-->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sette" viewBox="0 0 100 100"><path d="M9.52 6.00 L90.48 6.00 L54.58 94.00 L14.45 94.00 L35.57 44.02 L9.52 44.02 Z" fill="#EBFF55"/><path d="M18.52 15.00 L77.09 15.00 L48.53 85.00 L28.02 85.00 L49.14 35.02 L18.52 35.02 Z M23.12 19.60 L70.24 19.60 L45.44 80.40 L34.96 80.40 L56.08 30.42 L23.12 30.42 Z" fill="#131313" fill-rule="evenodd"/></symbol>
+  <symbol id="freccia" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="gioca" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="giu" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="testata">
+  <div class="dentro">
+    <a class="marchio" href="/it/" aria-label="SetteGames, la home">
+      <svg aria-hidden="true"><use href="#sette"/></svg>
+      <span class="parola">Sette<b>Games</b></span>
+    </a>
+    <button class="apri-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Sezioni">
+      <div class="voce-giochi">
+        <button class="apri-giochi" type="button" aria-expanded="false" aria-controls="sottomenu-giochi">Giochi <svg aria-hidden="true"><use href="#giu"/></svg></button>
+        <ul class="sottomenu" id="sottomenu-giochi" hidden>
+          <li><a href="/settebello/"><img src="/img/settebello-icona.webp" alt="" width="40" height="40"><span><b>Settebello</b><small>Scopa e Scopone · Android</small></span></a></li>
+          <li><a href="/briscola/"><img src="/img/briscola-icona.webp" alt="" width="40" height="40"><span><b>Briscola Online</b><small>Briscola · Android</small></span></a></li>
+          <li><a href="/tressette/"><img src="/img/tressette-icona.webp" alt="" width="40" height="40"><span><b>Tresette Online</b><small>Tresette e Traversone · Android</small></span></a></li>
+          <li><a href="/lastsheep/"><img src="/img/lastsheep-icona.webp" alt="" width="40" height="40"><span><b>Last Sheep Royale</b><small>Battle royale · Android</small></span></a></li>
+          <li><a href="/snake/"><img src="/img/snake-icona.webp" alt="" width="40" height="40"><span><b>Snake 100 Battle Royale</b><small>Battle royale · Android</small></span></a></li>
+          <li><a href="/games/"><span class="icona-mini" aria-hidden="true"><svg><use href="#gioca"/></svg></span><span><b>Minigiochi</b><small>Nel browser</small></span></a></li>
+          <li class="tutti"><a href="/it/#catalogo">Tutti i giochi <svg aria-hidden="true"><use href="#freccia"/></svg></a></li>
+        </ul>
+      </div>
+      <a href="/it/#chi-siamo">Chi siamo</a>
+      <a class="tasto primario piccolo" href="/it/#giochi">Scopri i giochi</a>
+    </nav>
+  </div>
+</header>
+<!--/sg:testata-->
+
+<main>
+
+  <p class="briciole"><a href="/it/">SetteGames</a> <a href="../">Tresette</a></p>
+
+  <header class="cappello kit">
+    <h1>Il tuo torneo di Tressette, pronto in tre passi</h1>
+    <p>Scrivi, mandi nel gruppo e giochi. È gratis e non devi iscriverti.</p>
+    <!-- Disegni dentro la pagina: nessun file da scaricare, quindi niente che possa mancare. -->
+    <ol class="passi">
+      <li><a href="#locandina"><svg viewBox="0 0 160 200" width="160" height="200" aria-hidden="true"><rect width="160" height="200" fill="#0b3fb0"/><circle cx="80" cy="112" r="52" fill="#f6b318"/><g transform="translate(42 122) rotate(-11)"><rect x="-21" y="-33" width="42" height="66" rx="4" fill="#fffdf6" stroke="#2b0f0a" stroke-width="1"/><circle cx="0" cy="-15" r="8" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="-15" r="3.6" fill="#b3200c"/><circle cx="0" cy="15" r="8" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="15" r="3.6" fill="#b3200c"/></g><g transform="translate(118 122) rotate(11)"><rect x="-21" y="-33" width="42" height="66" rx="4" fill="#fffdf6" stroke="#2b0f0a" stroke-width="1"/><circle cx="0" cy="-19" r="7" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="-19" r="3.15" fill="#b3200c"/><circle cx="0" cy="0" r="7" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="0" r="3.15" fill="#b3200c"/><circle cx="0" cy="19" r="7" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="19" r="3.15" fill="#b3200c"/></g><g transform="translate(80 112) rotate(0)"><rect x="-21" y="-33" width="42" height="66" rx="4" fill="#fffdf6" stroke="#2b0f0a" stroke-width="1"/><circle cx="0" cy="0" r="14" fill="#f6b318" stroke="#2b0f0a" stroke-width="1.4"/><circle cx="0" cy="0" r="6.3" fill="#b3200c"/></g><text x="10" y="34" textLength="140" lengthAdjust="spacingAndGlyphs" font-size="30" fill="#fff1cf">TORNEO DI</text><text x="10" y="64" textLength="140" lengthAdjust="spacingAndGlyphs" font-size="32" fill="#fff1cf">TRESSETTE</text><rect y="154" width="160" height="46" fill="#fff6e0"/><rect x="10" y="164" width="112" height="10" rx="2" fill="#2b0f0a"/><rect x="10" y="181" width="76" height="7" rx="2" fill="#8d7a6c"/></svg><span><b>1</b> Manda la locandina</span></a></li>
+      <li><a href="#regolamento"><svg viewBox="0 0 160 200" width="160" height="200" aria-hidden="true"><rect width="160" height="200" fill="#fff6e0"/><rect width="160" height="42" fill="#0b3fb0"/><text x="14" y="31" textLength="92" lengthAdjust="spacingAndGlyphs" font-size="27" fill="#fff1cf">REGOLE</text><text x="14" y="73" font-size="25" fill="#0b3fb0">1</text><rect x="38" y="56" width="106" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="67" width="78" height="7" rx="2" fill="#b9aca0"/><text x="14" y="104" font-size="25" fill="#0b3fb0">2</text><rect x="38" y="87" width="98" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="98" width="88" height="7" rx="2" fill="#b9aca0"/><text x="14" y="135" font-size="25" fill="#0b3fb0">3</text><rect x="38" y="118" width="106" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="129" width="60" height="7" rx="2" fill="#b9aca0"/><text x="14" y="166" font-size="25" fill="#0b3fb0">4</text><rect x="38" y="149" width="90" height="7" rx="2" fill="#2b0f0a"/><rect x="38" y="160" width="70" height="7" rx="2" fill="#b9aca0"/></svg><span><b>2</b> Manda le regole</span></a></li>
+      <li><a href="#tabellone"><svg viewBox="0 0 160 200" width="160" height="200" aria-hidden="true"><rect width="160" height="200" fill="#fff6e0"/><rect width="160" height="42" fill="#0b3fb0"/><text x="14" y="31" textLength="104" lengthAdjust="spacingAndGlyphs" font-size="27" fill="#fff1cf">CHI VINCE</text><path d="M68 84H80V158H68M80 121H92" fill="none" stroke="#2b0f0a" stroke-width="2"/><rect x="12" y="70" width="56" height="28" rx="4" fill="#fff" stroke="#2b0f0a" stroke-width="2"/><rect x="12" y="70" width="56" height="14" rx="3" fill="#0b3fb0"/><rect x="19" y="75" width="32" height="4" rx="2" fill="#fff"/><rect x="19" y="89" width="26" height="4" rx="2" fill="#8d7a6c"/><rect x="12" y="144" width="56" height="28" rx="4" fill="#fff" stroke="#2b0f0a" stroke-width="2"/><rect x="12" y="158" width="56" height="14" rx="3" fill="#0b3fb0"/><rect x="19" y="149" width="32" height="4" rx="2" fill="#8d7a6c"/><rect x="19" y="163" width="26" height="4" rx="2" fill="#fff"/><rect x="92" y="107" width="56" height="28" rx="4" fill="#fff" stroke="#2b0f0a" stroke-width="2"/><rect x="92" y="107" width="56" height="14" rx="3" fill="#0b3fb0"/><rect x="99" y="112" width="32" height="4" rx="2" fill="#fff"/><rect x="99" y="126" width="26" height="4" rx="2" fill="#8d7a6c"/></svg><span><b>3</b> Segna chi vince</span></a></li>
+    </ol>
+  </header>
+
+  <header class="cappello per-ospite">
+    <h1 id="ospite-titolo">Torneo di Tressette</h1>
+    <p id="ospite-quando"></p>
+  </header>
+
+  <header class="cappello per-allenati">
+    <h1>Allenati per il torneo</h1>
+    <p>Tresette Online è gratis. Giochi contro il computer, anche senza rete, quante volte vuoi.</p>
+  </header>
+
+  <section id="locandina" class="kit">
+    <h2><span class="num">1</span> La locandina</h2>
+    <p>Scrivi quello che sai. Quello che lasci vuoto non si vede.</p>
+    <div class="banco">
+      <form id="dati" autocomplete="off">
+        <fieldset class="scelta"><legend>Come si gioca</legend>
+          <label><input type="radio" name="formato" value="coppie" checked><span>A coppie</span></label>
+          <label><input type="radio" name="formato" value="soli"><span>Uno contro uno</span></label>
+        </fieldset>
+        <label class="campo">Dove<input name="dove" maxlength="60" placeholder="Circolo Il Sette, Via Roma 3"></label>
+        <div class="coppia">
+          <label class="campo">Giorno<input type="date" name="giorno"></label>
+          <label class="campo">Ora<input type="time" name="ora"></label>
+        </div>
+        <label class="campo">Iscrizione<input name="quota" maxlength="40" placeholder="5 € a testa"></label>
+        <label class="campo">Cosa si vince<input name="premio" maxlength="60" placeholder="Un prosciutto"></label>
+        <label class="campo">Per iscriversi<input name="info" maxlength="60" placeholder="Al banco, o Gino 333 123 4567"></label>
+        <fieldset class="scelta tinte"><legend>Colore</legend>
+          <label><input type="radio" name="tinta" value="blu" checked><span>Blu</span></label>
+          <label><input type="radio" name="tinta" value="rossa"><span>Rossa</span></label>
+        </fieldset>
+      </form>
+      <div class="foglio-vivo">
+        <div class="tela"><img id="tela" alt="La tua locandina" width="1080" height="1350" hidden></div>
+        <p class="tasti">
+          <button class="tasto" type="button" id="manda-locandina" disabled>Manda la locandina</button>
+        </p>
+        <p class="avviso" id="avviso-locandina" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="regolamento" class="per-tutti">
+    <h2><span class="num kit">2</span> Il regolamento</h2>
+    <p class="kit">Mandalo nel gruppo prima di giocare, così al tavolo non si discute.</p>
+    <p class="tasti kit">
+      <a class="tasto" id="whatsapp-regole" target="_blank" rel="noopener" href="https://wa.me/">Manda su WhatsApp</a>
+      <button class="tasto piano" type="button" id="copia-regole">Copia il testo</button>
+    </p>
+    <p class="avviso" id="avviso-regole" role="status"></p>
+    <ol class="regole">
+      <li><b>Il torneo.</b> Le sfide si tirano a sorte. Chi vince la partita passa il turno. Chi perde esce.</li>
+      <li><b>Le carte.</b> Mazzo da 40, di quelli che avete al tavolo. Dieci carte a testa. La più forte è il tre. Poi il due, l'asso, il re, il cavallo, il fante, il 7, il 6, il 5 e il 4.<span class="solo-soli"> Le altre venti carte restano coperte al centro, come mazzo da cui pescare.</span></li>
+      <li class="solo-coppie"><b>Le coppie.</b> I compagni si siedono di fronte. Le carte prese da tutti e due vanno in un mucchio solo, e i punti sono della coppia.</li>
+      <li><b>Chi comincia.</b> Chi dà le carte si tira a sorte, e comincia chi sta dopo di lui. Alla mano dopo, il mazzo passa al giocatore accanto. Chi prende una presa apre la presa dopo.</li>
+      <li><b>Si risponde al seme.</b> Chi apre gioca una carta. Gli altri devono giocare una carta dello stesso seme, se ce l'hanno. Se non ce l'hanno, giocano quello che vogliono, ma non prendono. Non c'è la briscola: prende la carta più forte del seme di chi ha aperto.</li>
+      <li class="solo-soli"><b>La pesca.</b> Dopo ogni presa si pesca una carta, prima chi ha preso. La carta pescata si fa vedere all'altro. Quando il mazzo è finito si gioca senza pescare.</li>
+      <li class="solo-coppie"><b>I segni.</b> Chi apre la presa può dire una parola al compagno, e deve essere vera: <em>busso</em> (gioca la carta più alta che hai di questo seme, e poi tornaci), <em>volo</em> (è l'ultima che ho di questo seme), <em>striscio</em> (ne ho ancora). Altro non si dice. In molti circoli non si parla affatto: se volete così, scrivetelo nel gruppo.</li>
+      <li><b>Quanto vale.</b> L'asso vale 1 punto. Il tre, il due, il re, il cavallo e il fante valgono un terzo di punto ciascuno. Il 7, il 6, il 5 e il 4 non valgono niente. Chi fa l'ultima presa prende 1 punto in più. Ogni tre terzi fanno un punto, e i terzi che avanzano non contano. Una mano vale 11 punti.</li>
+      <li><b>Gli accusi.</b> Alla fine della prima presa si dicono gli accusi, contando le carte come erano state date. La napoletana, cioè tre, due e asso dello stesso seme, vale 3 punti. Il buongioco, cioè tre tre, tre due o tre assi, vale 3 punti; tutti e quattro valgono 4. Si sommano. Nell'app li conta il gioco. Al tavolo vanno detti, e chi non li dice non li segna.<span class="solo-soli"> A due si può accusare anche dopo, ma solo con la carta appena pescata.</span></li>
+      <li><b>Chi vince.</b> <span class="solo-coppie">Si gioca a 31 punti.</span><span class="solo-soli">Si gioca a 21 punti.</span> Si giocano più mani e si sommano i punti. Vince chi passa il traguardo con più punti. Se in testa sono pari, si gioca un'altra mano. Con poco tempo si può giocare una mano sola: vince chi fa più punti, e se è pari si rigioca. Da casa a casa cambia: decidetelo prima, nel gruppo.</li>
+      <li><b>Il cappotto.</b> Chi fa tutte le prese della mano vince subito la partita. Al bar il premio per il cappotto cambia da zona a zona. Qui, come nell'app, vale la partita.</li>
+      <li><b>Al tavolo.</b> Carta giocata non si riprende. Sui dubbi decide chi organizza.</li>
+    </ol>
+    <div class="valori">
+      <h3>Quanto vale ogni carta</h3>
+      <div class="fila"><figure><span data-carta="coppe-3" data-larghezza="54"></span><figcaption>Tre<b>1/3</b></figcaption></figure><figure><span data-carta="coppe-2" data-larghezza="54"></span><figcaption>Due<b>1/3</b></figcaption></figure><figure><span data-carta="coppe-1" data-larghezza="54"></span><figcaption>Asso<b>1</b></figcaption></figure><figure><span data-carta="coppe-10" data-larghezza="54"></span><figcaption>Re<b>1/3</b></figcaption></figure><figure><span data-carta="coppe-9" data-larghezza="54"></span><figcaption>Cavallo<b>1/3</b></figcaption></figure></div>
+      <p>Sono le prime cinque carte, dalla più forte. Anche il fante vale 1/3. Dal 7 al 4 non vale niente.</p>
+    </div>
+    <p class="kit">Mai giocato? <a href="../regole/">Come si gioca a Tresette</a>, con gli esempi, e <a href="../punteggio/">come si conta il punteggio</a>.</p>
+  </section>
+
+  <section id="tabellone" class="per-tutti">
+    <h2 class="kit"><span class="num">3</span> Il tabellone</h2>
+    <div id="iscritti" class="kit">
+      <p>Scrivi chi gioca. Al sorteggio pensa il telefono.</p>
+      <form id="aggiungi" autocomplete="off">
+        <label class="campo"><span id="etichetta-nome">Una coppia</span><input id="nome" maxlength="32" enterkeyhint="done" placeholder="Anna e Gino"></label>
+        <button class="tasto piano" type="submit">Aggiungi</button>
+      </form>
+      <p class="avviso" id="avviso-nomi" role="status"></p>
+      <ol id="nomi"></ol>
+      <p class="tasti"><button class="tasto" type="button" id="sorteggia" disabled>Fai il sorteggio</button></p>
+    </div>
+    <div id="gara" hidden>
+      <p id="stato" role="status"></p>
+      <div id="turni" role="group" aria-label="I turni"></div>
+      <div id="albero"></div>
+      <p class="avviso" id="avviso-gara" role="status"></p>
+      <p class="tasti kit">
+        <a class="tasto" id="whatsapp" target="_blank" rel="noopener">Manda su WhatsApp</a>
+        <button class="tasto piano" type="button" id="copia">Copia il link</button>
+      </p>
+      <p class="tasti piccoli kit">
+        <button class="link" type="button" id="correggi">Correggi un nome</button>
+        <button class="link" type="button" id="rifai">Rifai il sorteggio</button>
+      </p>
+      <p class="per-ospite tasti piccoli"><button class="link" type="button" id="continua">Organizzi tu? Segna i risultati da qui</button></p>
+    </div>
+    <p id="link-rotto" hidden>Questo link è arrivato a metà. Chiedi a chi organizza di mandarlo di nuovo.</p>
+  </section>
+
+  <aside class="gioca" id="scarica">
+    <img src="/img/tressette-icona.webp" alt="" width="72" height="72">
+    <div>
+      <h2>Allenati con Tresette Online</h2>
+      <p>Gratis, contro il computer, anche senza rete, o online. A 2, a 4 in coppia e il Traversone.</p>
+    </div>
+    <p class="negozi">
+      <a class="badge-store" href="https://play.google.com/store/apps/details?id=it.settebello.tressette&amp;referrer=utm_source%3Dsito%26utm_campaign%3Dtorneo" rel="noopener" aria-label="Disponibile su Google Play" data-evento="store_outbound_click" data-gioco="tressette" data-store="google_play"><img src="/img/store/google-play-it.png" alt="Disponibile su Google Play" width="187" height="72"></a>
+      <a class="badge-store" data-ios="tressette" hidden href="https://apps.apple.com/app/id6836715004?ct=torneo" rel="noopener" aria-label="Scarica su App Store" data-evento="store_outbound_click" data-gioco="tressette" data-store="app_store"><img src="/img/store/app-store-it.svg" alt="Scarica su App Store" width="164" height="55"></a>
+    </p>
+    <p class="iphone" data-ios-presto="tressette">Su iPhone arriva presto.</p>
+  </aside>
+
+  <p class="per-ospite per-allenati porta-kit"><a href="/tressette/torneo/">Vuoi fare un torneo anche tu? Qui trovi locandina, regolamento e tabellone</a></p>
+
+  <section class="kit">
+    <h2>Le domande di chi organizza</h2>
+    <h3>Quanti giocatori servono per un torneo di Tressette?</h3><p>Da 2 a 32, singoli o in coppia. Il Tressette si gioca di solito in quattro, due contro due, quindi le coppie sono il formato più comune. Con 8 o 16 il tabellone viene pieno, ma funziona con qualunque numero.</p><h3>Si può fare un torneo di Tressette a coppie?</h3><p>Sì, è il modo più usato. Ogni sfida è un tavolo da quattro: due coppie, il compagno seduto di fronte, dieci carte a testa. Nel kit scegli «A coppie» e il tabellone conta le coppie.</p><h3>E se siamo dispari?</h3><p>Qualcuno riposa al primo turno ed entra al secondo. Chi riposa lo decide il sorteggio.</p><h3>Quanti mazzi e quanti tavoli servono?</h3><p>Un mazzo da 40 e un tavolo per ogni sfida del primo turno. Con 8 coppie: 4 tavoli e 4 mazzi.</p><h3>A quanti punti si gioca?</h3><p>Come nell'app: a 31 punti in quattro, a 21 punti in due. Con poco tempo si può giocare una mano sola. Da casa a casa cambia: decidete prima e scrivetelo nel gruppo.</p><h3>Quanto dura un torneo di Tressette?</h3><p>Conta una decina di minuti a mano. A 31 punti, in quattro, servono di solito quattro o cinque mani; a 21, in due, tre o quattro; con una mano sola basta una decina di minuti a turno. Con 8 coppie i turni sono 3, con 16 sono 4. Sono stime: dipende da quanto si chiacchiera.</p><h3>Si possono usare gli accusi al torneo?</h3><p>Sì, sono nel regolamento del kit: napoletana e buongioco si dicono dopo la prima presa. Se vuoi un torneo senza, scrivilo nel gruppo prima di cominciare.</p><h3>Servono permessi?</h3><p>Se chiedi una quota o metti dei premi, senti prima il Comune o la tua associazione.</p><h3>Dove finiscono i nomi che scrivo?</h3><p>Restano nel tuo telefono e nel link che mandi tu. A noi non arriva niente.</p>
+  </section>
+
+  <section class="kit">
+    <h2>Le guide al Tresette</h2>
+    <div class="altre">
+    <a href="../regole/">Come si gioca a Tresette<span>Carte, seme, accusi, punti e Traversone.</span></a>
+    <a href="../punteggio/">Il punteggio del Tresette<span>Quanto vale ogni carta, gli accusi, chi vince.</span></a>
+    <a href="../a-due/">Tresette a 2<span>Uno contro uno, con la pesca.</span></a>
+    <a href="../a-quattro/">Tresette a 4 in coppia<span>Il compagno di fronte, busso, volo e striscio.</span></a>
+    <a href="../traversone/">Traversone<span>Vince chi fa meno punti. L'asso di bastoni vale 11.</span></a>
+    <a href="/settebello/torneo/">Il torneo di scopa<span>Stesso kit, per chi gioca a scopa.</span></a>
+    <a href="/briscola/torneo/">Il torneo di briscola<span>Stesso kit, per chi gioca a briscola.</span></a>
+    </div>
+  </section>
+
+</main>
+
+<!--sg:piede-->
+<footer class="piede">
+  <div class="dentro">
+    <div>
+      <a class="marchio" href="/it/" aria-label="SetteGames, la home">
+        <svg aria-hidden="true"><use href="#sette"/></svg>
+        <span class="parola">Sette<b>Games</b></span>
+      </a>
+      <p class="firma">PLAY DIFFERENT<span>.</span></p>
+      <!-- Sede, registro delle imprese e REA (art. 2250 c.c.): non si tolgono. -->
+      <p>SetteGames è un marchio di <strong>PK - PROJECT KEY S.R.L.</strong></p>
+      <p>Via Città della Pieve 76 — 00191 Roma (RM), Italia</p>
+      <p>P. IVA e C.F. 15538561000 · Registro delle imprese di Roma, REA 1597981</p>
+      <p><a href="mailto:supporto@settegames.com">supporto@settegames.com</a></p>
+    </div>
+    <nav aria-label="Documenti">
+      <a href="/settebello/privacy.html">Privacy</a>
+      <a href="/settebello/termini.html">Termini</a>
+      <a href="/games/privacy.html">Privacy dei minigiochi</a>
+      <a href="/lastsheep/privacy.html">Privacy di Last Sheep</a>
+      <a href="/settebello/elimina-account.html">Elimina l'account</a>
+    </nav>
+  </div>
+</footer>
+<script src="/sito.js" defer></script>
+<!--/sg:piede-->
+</body>
+</html>
