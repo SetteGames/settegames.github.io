@@ -121,3 +121,26 @@ async function avvia() {
 }
 
 avvia();
+
+/**
+ * Chi arriva dal Condividi dell'app porta i suoi codici nell'indirizzo (`utm_source=condivisione…`): il badge di
+ * Google Play li passa allo store al posto di `utm_source=sito`, così l'installazione conta per la condivisione.
+ * Senza codici nell'indirizzo il badge resta com'è scritto nella pagina.
+ */
+function codiciAlBadge() {
+  const q = new URLSearchParams(location.search);
+  const pulito = (v) => String(v || '').toLowerCase().replace(/[^a-z0-9_-]+/g, '_').slice(0, 60);
+  // Una sorgente vuota o fatta solo di caratteri non ammessi non conta: resta il badge del sito.
+  if (!pulito(q.get('utm_source')).replace(/_/g, '')) return;
+  const rif = [
+    ['utm_source', pulito(q.get('utm_source'))],
+    ['utm_medium', pulito(q.get('utm_medium'))],
+    ['utm_campaign', pulito(q.get('utm_campaign')) || 'mano-del-giorno'],
+    ['utm_content', pulito(q.get('utm_content'))],
+  ].filter(([, v]) => v).map(([k, v]) => `${k}=${v}`).join('&');
+  for (const a of document.querySelectorAll('a[data-store="google_play"]')) {
+    a.href = `https://play.google.com/store/apps/details?id=it.settebello.briscola&referrer=${encodeURIComponent(rif)}`;
+  }
+}
+codiciAlBadge();
+
