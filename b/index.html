@@ -52,7 +52,7 @@
     <div class="codice" id="codice"></div>
     <p class="piccolo" id="nota"></p>
   </div>
-  <a class="tasto" id="play" href="https://play.google.com/store/apps/details?id=it.settebello.briscola">Scarica da Google Play</a>
+  <a class="tasto" id="play" href="https://play.google.com/store/apps/details?id=it.settebello.briscola&amp;referrer=utm_source%3Dsito%26utm_medium%3Dseo%26utm_campaign%3Dinvito-briscola">Scarica da Google Play</a>
   <p class="piccolo"><a href="/briscola/regole/">Come si gioca a Briscola</a></p>
 </main>
 <script>
@@ -81,7 +81,7 @@
     }
     // Su iPhone il gioco è sull'App Store (dal 25/11/2026 tutte e tre le carte): l'App Store non passa il codice.
     if (/iPhone|iPad|iPod/.test(navigator.userAgent)) {
-      var tasto = document.getElementById('play'); tasto.href = 'https://apps.apple.com/app/id6824986710'; tasto.textContent = 'Scarica dall\'App Store';
+      var tasto = document.getElementById('play'); tasto.href = 'https://apps.apple.com/app/id6824986710?ct=invito-briscola'; tasto.textContent = 'Scarica dall\'App Store';
       if (tipo === 'invita') document.getElementById('nota').textContent = 'Installa il gioco dall\'App Store.';
     }
     /*
