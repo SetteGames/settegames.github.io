@@ -3,28 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Eliminare l'account di Settebello</title>
+<title>SetteGames · Elimina i tuoi dati</title>
+<meta name="description" content="Come eliminare l'account o i dati nei giochi SetteGames: Settebello, Last Sheep Royale, Snake 100, Domino POP, Dama Italiana, Solitario Carte Napoletane, Scala 40, Poker, Wopty.">
 <!--
-  QUESTA PAGINA SI È SPOSTATA, E NON PUÒ SPARIRE.
-  ===============================================
-  Il sito adesso ospita più giochi, e i documenti di Settebello stanno in
-  `settebello/`. Ma questo indirizzo è **già stato dato a terzi** e non si può
-  ritirare con un rinomino:
+  QUESTA PAGINA NON PUÒ SPARIRE.
+  ==============================
+  Fino al 23/12/2026 era solo un rimando (refresh a 0 secondi) a
+  `settebello/elimina-account.html`, dove stanno i documenti di Settebello.
+  Ma questo indirizzo è **già stato dato a terzi** e non si può ritirare:
 
-  · `privacy.html` è registrato **su Meta** come URL per l'eliminazione dei
-    dati utente (vedi TOOLS.md, sezione Supabase → Accesso social);
-  · gli stessi indirizzi possono essere già dentro alla scheda della Play
-    Console e dentro a build già distribuite.
+  · può essere su Meta e dentro alla scheda della Play Console come URL per
+    l'eliminazione dei dati (vedi TOOLS.md, sezione Supabase → Accesso social);
+  · può essere dentro a build già distribuite.
 
-  Un 404 su uno di questi due posti non è un link rotto: è una configurazione
-  che smette di funzionare, e nel caso di Meta è l'accesso con Facebook.
-
-  GitHub Pages è statico e non fa redirect veri: questo è il modo che c'è —
-  `canonical` per i motori di ricerca, `refresh` per chi arriva col browser,
-  e un link scritto per chi ha JavaScript spento.
+  Un 404 qui non è un link rotto: è una configurazione che smette di
+  funzionare. Dal 23/12/2026 la pagina è l'elenco di tutti i giochi: il
+  refresh è stato tolto (con il rimando automatico nessuno, revisori degli
+  store compresi, vedeva le sezioni dei giochi nuovi). Settebello resta il
+  primo riquadro, in cima, con i passi in breve e il link alla sua pagina
+  completa: chi arriva per Settebello trova subito come si fa.
+  Indirizzi fissi delle sezioni (vanno negli store, non si cambiano):
+  #domino #dama #mazzo #scala-40 #poker #wopty, in inglese #en-…
+  Testo da docs/studio/os/legale/PRIVACY-BOZZA.md § 5, senza le frasi fra
+  quadre; il tasto «Cancella i miei dati» si scrive solo per i giochi dove il
+  file del gioco in docs/studio/os/legale/ dice che funziona davvero.
 -->
-<link rel="canonical" href="https://settegames.com/settebello/elimina-account.html">
-<meta http-equiv="refresh" content="0; url=settebello/elimina-account.html">
+<link rel="canonical" href="https://settegames.com/elimina-account.html">
 <!--sg:testa-->
 <link rel="stylesheet" href="/pop.css">
 <link rel="icon" type="image/svg+xml" href="/img/sette-piccolo.svg">
@@ -32,11 +36,220 @@
 <link rel="stylesheet" href="stile.css">
 </head>
 <body class="pagina">
+<!--sg:testata-->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="sette" viewBox="0 0 100 100"><path d="M9.52 6.00 L90.48 6.00 L54.58 94.00 L14.45 94.00 L35.57 44.02 L9.52 44.02 Z" fill="#EBFF55"/><path d="M18.52 15.00 L77.09 15.00 L48.53 85.00 L28.02 85.00 L49.14 35.02 L18.52 35.02 Z M23.12 19.60 L70.24 19.60 L45.44 80.40 L34.96 80.40 L56.08 30.42 L23.12 30.42 Z" fill="#131313" fill-rule="evenodd"/></symbol>
+  <symbol id="freccia" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="gioca" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></symbol>
+  <symbol id="giu" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header class="testata">
+  <div class="dentro">
+    <a class="marchio" href="/it/" aria-label="SetteGames, la home">
+      <svg aria-hidden="true"><use href="#sette"/></svg>
+      <span class="parola">Sette<b>Games</b></span>
+    </a>
+    <button class="apri-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      Menu
+    </button>
+    <nav class="menu" id="menu" aria-label="Sezioni">
+      <div class="voce-giochi">
+        <button class="apri-giochi" type="button" aria-expanded="false" aria-controls="sottomenu-giochi">Giochi <svg aria-hidden="true"><use href="#giu"/></svg></button>
+        <ul class="sottomenu" id="sottomenu-giochi" hidden>
+          <li><a href="/settebello/"><img src="/img/settebello-icona.webp" alt="" width="40" height="40"><span><b>Settebello</b><small>Scopa e Scopone · Android</small></span></a></li>
+          <li><a href="/briscola/"><img src="/img/briscola-icona.webp" alt="" width="40" height="40"><span><b>Briscola Online</b><small>Briscola · Android</small></span></a></li>
+          <li><a href="/tressette/"><img src="/img/tressette-icona.webp" alt="" width="40" height="40"><span><b>Tresette Online</b><small>Tresette e Traversone · Android</small></span></a></li>
+          <li><a href="/lastsheep/"><img src="/img/lastsheep-icona.webp" alt="" width="40" height="40"><span><b>Last Sheep Royale</b><small>Battle royale · Android</small></span></a></li>
+          <li><a href="/snake/"><img src="/img/snake-icona.webp" alt="" width="40" height="40"><span><b>Snake 100 Battle Royale</b><small>Battle royale · Android</small></span></a></li>
+          <li><a href="/games/"><span class="icona-mini" aria-hidden="true"><svg><use href="#gioca"/></svg></span><span><b>Minigiochi</b><small>Nel browser</small></span></a></li>
+          <li class="tutti"><a href="/it/#catalogo">Tutti i giochi <svg aria-hidden="true"><use href="#freccia"/></svg></a></li>
+        </ul>
+      </div>
+      <a href="/it/#chi-siamo">Chi siamo</a>
+      <a class="tasto primario piccolo" href="/it/#giochi">Scopri i giochi</a>
+    </nav>
+  </div>
+</header>
+<!--/sg:testata-->
 <main class="legge">
-  <h1>Questa pagina si è spostata</h1>
-  <p>I documenti di Settebello stanno in una loro area:
-  <a href="settebello/elimina-account.html"><strong>Eliminare l'account di Settebello</strong></a>.</p>
-  <p>Se non vieni portato lì da solo, tocca il collegamento qui sopra.</p>
+<p class="briciole">
+  <a href="/it/">SetteGames</a> &nbsp;·&nbsp;
+  <a href="privacy.html">Informativa privacy</a> &nbsp;·&nbsp;
+  <a href="cancellazione.html">Stato di una cancellazione</a> &nbsp;·&nbsp;
+  <a href="#en">English</a>
+</p>
+<h1>Elimina il tuo account o i tuoi dati</h1>
+<p class="data">Ultimo aggiornamento: 25 dicembre 2026</p>
+
+<div class="box">
+  <p><strong>Settebello: Scopa Online e Briscola Online.</strong> La pagina completa è
+  <a href="settebello/elimina-account.html"><strong>Eliminare l'account di Settebello</strong></a>.
+  In breve: nell'app, Profilo → «Il tuo salvataggio» → «Cancella l'account», poi scrivi CANCELLA per
+  confermare. Se non riesci ad aprire l'app, scrivi a
+  <a href="mailto:supporto@settegames.com?subject=Eliminazione%20account%20Settebello">supporto@settegames.com</a>
+  dall'indirizzo con cui ti sei registrato.</p>
+</div>
+
+<p>Gli altri giochi di <strong>PK - PROJECT KEY S.R.L.</strong> (SetteGames):</p>
+<ul>
+  <li><a href="lastsheep/delete.html"><strong>Last Sheep Royale e Snake 100</strong></a>: hanno un account
+  solo, e si cancella per tutti e due.</li>
+  <li><strong>Accesso con Facebook</strong>: come cancellare i dati da Facebook lo dice
+  <a href="privacy.html#cancellare">l'informativa di SetteGames</a>.</li>
+  <li>I giochi senza account, qui sotto: <a href="#domino">Domino POP</a>, <a href="#dama">Dama Italiana</a>,
+  <a href="#mazzo">Solitario Carte Napoletane</a>, <a href="#scala-40">Scala 40</a>,
+  <a href="#burraco">Burraco Online POP</a>, <a href="#poker">Poker Texas Hold'em: Torneo</a>, <a href="#wopty">Wopty Health Friend</a>.</li>
+</ul>
+
+<h2 id="senza-account">I giochi senza account</h2>
+<p>Questi giochi non ti chiedono di registrarti: i dati sul nostro server sono legati a un numero casuale
+dell'installazione, non al tuo nome. Per cancellarli:</p>
+<ul>
+  <li><strong>dal gioco</strong>, dove c'è il tasto: la sezione del gioco qui sotto dice se c'è e dove;</li>
+  <li><strong>per email</strong>: scrivi a <a href="mailto:supporto@settegames.com">supporto@settegames.com</a>
+  con il codice dell'installazione, se il gioco lo mostra. Se hai già tolto l'app e non hai il codice, i
+  dati sul server non hanno il tuo nome e non possiamo sapere quali sono.</li>
+</ul>
+<p><strong>Che cosa si cancella:</strong> eventi di gioco, monete, premi, risultati.
+<strong>Che cosa resta:</strong> le ricevute degli acquisti presso Google Play o l'App Store, che gestiscono
+loro. Che dati tratta ogni gioco lo dice <a href="privacy.html#giochi-senza-account">l'informativa</a>.</p>
+
+<h2 id="domino">Domino POP — elimina i tuoi dati</h2>
+<p>Nel gioco: Impostazioni → «Cancella i miei dati» → conferma. Serve la connessione a internet.</p>
+
+<h2 id="dama">Dama Italiana — elimina i tuoi dati</h2>
+<p>Nel gioco: Impostazioni → «Cancella i miei dati» → conferma. Serve la connessione a internet: se il gioco ti
+dice che il server non ha confermato, riprova più tardi.</p>
+
+<h2 id="mazzo">Solitario Carte Napoletane — elimina i tuoi dati</h2>
+<p>Dal menu del gioco: «Cancella i miei dati» → conferma. Serve la connessione a internet. Se non riesce, copia
+dallo stesso menu il «Codice di questa installazione» e mandalo a
+<a href="mailto:supporto@settegames.com?subject=Solitario%20Carte%20Napoletane%3A%20cancellazione%20dei%20dati">supporto@settegames.com</a>:
+cancelliamo entro trenta giorni.</p>
+
+<h2 id="scala-40">Scala 40 — elimina i tuoi dati</h2>
+<p>Nel gioco: Impostazioni → «Cancella i miei dati», poi tocca ancora per confermare. Serve la connessione a
+internet. Toglie i dati dal nostro server; i progressi sul telefono spariscono quando togli l'app.</p>
+
+<h2 id="burraco">Burraco Online POP — elimina i tuoi dati</h2>
+<p>Copia il «Codice di questa installazione» dal menu di pausa della partita (☰) e mandalo a
+<a href="mailto:supporto@settegames.com?subject=Burraco%3A%20cancellazione%20dei%20dati">supporto@settegames.com</a>:
+cancelliamo entro trenta giorni. Quello che sta sul telefono sparisce quando togli l'app.</p>
+
+<h2 id="poker">Poker Texas Hold'em: Torneo — elimina i tuoi dati</h2>
+<p>Nel gioco: Impostazioni → «Cancella i miei dati» → conferma. Il telefono si svuota subito; la richiesta al
+nostro server si ripete finché non va a buon fine, quindi non togliere l'app prima di esserti collegato a
+internet.</p>
+
+<h2 id="wopty">Wopty Health Friend — elimina i tuoi dati</h2>
+<p>Wopty non ha server né account: i tuoi dati stanno solo sul telefono e noi non li abbiamo. Li cancelli
+dall'app: Tu → «Elimina tutto». Per fermare solo la lettura della salute: «Non usarlo più», oppure togli i
+permessi in Health Connect o Apple Health. Dettagli nella
+<a href="wopty/privacy.html#it">privacy di Wopty</a>.</p>
+
+<hr>
+
+<section id="en" lang="en">
+<h2 style="font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.05;letter-spacing:-0.03em;margin:8px 0 12px;text-wrap:wrap">Delete your account or your data</h2>
+<p class="data">Last updated: 25 December 2026</p>
+
+<div class="box">
+  <p><strong>Settebello: Scopa Online and Briscola Online.</strong> The full page (in Italian) is
+  <a href="settebello/elimina-account.html"><strong>Eliminare l'account di Settebello</strong></a>.
+  In short: in the app, Profilo → «Il tuo salvataggio» → «Cancella l'account», then type CANCELLA to
+  confirm. If you can't open the app, write to
+  <a href="mailto:supporto@settegames.com?subject=Eliminazione%20account%20Settebello">supporto@settegames.com</a>
+  from the address you signed up with.</p>
+</div>
+
+<p>The other games by <strong>PK - PROJECT KEY S.R.L.</strong> (SetteGames):</p>
+<ul>
+  <li><a href="lastsheep/delete.html"><strong>Last Sheep Royale and Snake 100</strong></a>: they share one
+  account, deleted for both.</li>
+  <li><strong>Facebook Login</strong>: how to delete your data from Facebook is in
+  <a href="privacy.html#en">the SetteGames privacy policy</a>.</li>
+  <li>The games without an account, below: <a href="#en-domino">Domino POP</a>,
+  <a href="#en-dama">Dama Italiana</a>, <a href="#en-mazzo">Solitario Carte Napoletane</a>,
+  <a href="#en-scala-40">Scala 40</a>, <a href="#en-burraco">Burraco Online POP</a>,
+  <a href="#en-poker">Poker Texas Hold'em: Tournament</a>,
+  <a href="#en-wopty">Wopty Health Friend</a>.</li>
+</ul>
+
+<h2 id="en-senza-account">Games without an account</h2>
+<p>These games don't ask you to sign up: the data on our server is linked to a random installation
+number, not to your name. To delete it:</p>
+<ul>
+  <li><strong>in the game</strong>, where there is a button: the game's section below says whether there
+  is one and where;</li>
+  <li><strong>by email</strong>: write to <a href="mailto:supporto@settegames.com">supporto@settegames.com</a>
+  with the installation code, if the game shows it. If you have already removed the app and don't have the
+  code, the data on the server has no name on it and we can't tell which is yours.</li>
+</ul>
+<p><strong>What is deleted:</strong> game events, coins, rewards, results. <strong>What stays:</strong>
+purchase receipts at Google Play or the App Store, which they handle. What data each game uses is in
+<a href="privacy.html#en-giochi-senza-account">the privacy policy</a>.</p>
+
+<h2 id="en-domino">Domino POP — delete your data</h2>
+<p>In the game: Settings → «Delete my data» → confirm. You need an internet connection.</p>
+
+<h2 id="en-dama">Dama Italiana — delete your data</h2>
+<p>In the game: Settings → «Delete my data» → confirm. You need an internet connection: if the game says the
+server didn't confirm, try again later.</p>
+
+<h2 id="en-mazzo">Solitario Carte Napoletane — delete your data</h2>
+<p>From the game's menu: «Delete my data» → confirm. You need an internet connection. If it doesn't work, copy the
+«Code for this install» from the same menu and send it to
+<a href="mailto:supporto@settegames.com?subject=Solitario%20Carte%20Napoletane%3A%20data%20deletion">supporto@settegames.com</a>:
+we delete within thirty days.</p>
+
+<h2 id="en-scala-40">Scala 40 — delete your data</h2>
+<p>In the game: Settings → «Delete my data», then tap again to confirm. You need an internet connection. It
+removes the data from our server; the progress on your phone goes away when you remove the app.</p>
+
+<h2 id="en-burraco">Burraco Online POP — delete your data</h2>
+<p>Copy the «Code of this install» from the match's pause menu (☰) and send it to
+<a href="mailto:supporto@settegames.com?subject=Burraco%3A%20data%20deletion">supporto@settegames.com</a>:
+we delete within thirty days. What is on your phone goes away when you remove the app.</p>
+
+<h2 id="en-poker">Poker Texas Hold'em: Tournament — delete your data</h2>
+<p>In the game: Settings → «Delete my data» → confirm. Your phone is cleared at once; the request to our server is
+repeated until it succeeds, so don't remove the app before connecting to the internet.</p>
+
+<h2 id="en-wopty">Wopty Health Friend — delete your data</h2>
+<p>Wopty has no servers or accounts: your data is only on your phone and we don't have it. Delete it in
+the app: You → «Delete all data». To stop only the health reading: «Stop using it», or remove the
+permissions in Health Connect or Apple Health. Details in the
+<a href="wopty/privacy.html#delete">Wopty privacy policy</a>.</p>
+</section>
+
+<p class="data">PK - PROJECT KEY S.R.L. · Via Città della Pieve 76, 00191 Roma (RM) · P. IVA 15538561000 · REA Roma 1597981</p>
 </main>
+<!--sg:piede-->
+<footer class="piede">
+  <div class="dentro">
+    <div>
+      <a class="marchio" href="/it/" aria-label="SetteGames, la home">
+        <svg aria-hidden="true"><use href="#sette"/></svg>
+        <span class="parola">Sette<b>Games</b></span>
+      </a>
+      <p class="firma">PLAY DIFFERENT<span>.</span></p>
+      <!-- Sede, registro delle imprese e REA (art. 2250 c.c.): non si tolgono. -->
+      <p>SetteGames è un marchio di <strong>PK - PROJECT KEY S.R.L.</strong></p>
+      <p>Via Città della Pieve 76 — 00191 Roma (RM), Italia</p>
+      <p>P. IVA e C.F. 15538561000 · Registro delle imprese di Roma, REA 1597981</p>
+      <p><a href="mailto:supporto@settegames.com">supporto@settegames.com</a></p>
+    </div>
+    <nav aria-label="Documenti">
+      <a href="/settebello/privacy.html">Privacy</a>
+      <a href="/settebello/termini.html">Termini</a>
+      <a href="/games/privacy.html">Privacy dei minigiochi</a>
+      <a href="/lastsheep/privacy.html">Privacy di Last Sheep</a>
+      <a href="/settebello/elimina-account.html">Elimina l'account</a>
+    </nav>
+  </div>
+</footer>
+<script src="/sito.js" defer></script>
+<!--/sg:piede-->
 </body>
 </html>

@@ -25,6 +25,11 @@ body.torneo h2 { font-size: clamp(1.75rem, 4vw, 2.25rem); display: flex; align-i
 
 /* --- i tre passi: disegni SVG dentro la pagina --- */
 .cappello.kit h1 { max-width: 17ch; }
+/* I titoli delle viste «ospite» e «allenati» sono h2 (un solo h1 per pagina), con l'aspetto del titolo del cappello. */
+body.pagina.torneo .cappello h2 {
+  display: block; margin: 0; font-size: clamp(2.3rem, 6vw, 4rem); line-height: 0.98;
+  letter-spacing: -0.03em; color: var(--lime);
+}
 body.torneo .passi { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(10px, 3vw, 32px); }
 body.torneo .passi li { margin: 0; }
 .cappello .passi a[href] { display: block; text-decoration: none !important; color: var(--bianco); font-weight: 700; line-height: 1.25; font-size: clamp(0.9375rem, 2.6vw, 1.25rem); }
