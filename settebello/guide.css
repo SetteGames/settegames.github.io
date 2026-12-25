@@ -100,3 +100,10 @@
 /* I badge ufficiali degli store (Google Play dal 7 ott 2026, App Store dal 27 ott):
    sempre quelli, mai un tasto nostro. Misure e allineamento in /pop.css. */
 .negozi { margin: 16px 0 4px; }
+
+/* --- a telefono la risposta sta nel primo schermo: l'indice è una riga che scorre --- */
+@media (max-width: 640px) {
+  .cappello .indice { flex-wrap: nowrap; overflow-x: auto; padding: 0 0 6px; -webkit-overflow-scrolling: touch; }
+  .cappello .indice li { flex: 0 0 auto; margin: 0; }
+}
+body.pagina .cappello .breve strong { color: var(--lime); }
