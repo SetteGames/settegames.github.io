@@ -167,3 +167,5 @@ main.invito .codice-grande { background: var(--rialzo); color: var(--bianco); bo
   body.pagina main:not(.legge):not(.invito) section { padding: 22px 20px 10px; }
   .cappello { padding: 28px 0 40px; }
 }
+
+.cappello .volto-gioco { display: block; width: 100%; max-width: 560px; height: auto; margin: 20px 0 4px; border-radius: 18px; }
