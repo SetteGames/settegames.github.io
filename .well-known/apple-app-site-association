@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["Y7K95H77LY.com.settegames.scalaquaranta"],
+        "components": [{ "/": "/s40/*", "comment": "Inviti di Scala 40" }]
+      }
+    ]
+  }
+}

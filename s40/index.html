@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scala 40: a friend invited you · SetteGames</title>
+<meta name="description" content="A friend invited you to a game of Scala 40. Here is the code of the table.">
+<!-- Pagina personale di un invito: non va nei risultati di ricerca. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SetteGames">
+<meta property="og:title" content="Scala 40: your friend is waiting at the table">
+<meta property="og:description" content="Open the invite to see the code of the table.">
+<meta property="og:image" content="https://settegames.com/img/scala-40-icona.webp">
+<link rel="icon" href="/img/scala-40-icona.webp">
+<link rel="stylesheet" href="/stile.css">
+<link rel="stylesheet" href="/pop.css">
+<style>
+  .invito { max-width: 560px; margin: 0 auto; padding: 32px 16px 48px; text-align: center; }
+  .invito img { border-radius: 22px; }
+  .invito h1 { margin: 16px 0 12px; }
+  .codice { display: inline-block; font: 700 32px/1.2 ui-monospace, Menlo, monospace; letter-spacing: 6px;
+            padding: 12px 20px; border-radius: 12px; background: #202020; color: #ebff55; border: 1px solid #454545; margin: 4px 0; user-select: all; }
+  .invito .tasto { display: inline-block; margin-top: 20px; }
+  .arrivo { margin-top: 20px; font-weight: 700; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body class="pagina">
+<main class="invito">
+  <!--
+    LA PAGINA DEL LINK DELL'AMICO (Scala 40, contorno punto 11; ScalaQuaranta/src/invito.js).
+    Con l'app installata e il dominio verificato (/.well-known/) il link apre l'app e qui non si arriva.
+    Finché il gioco non è negli store: codice e «in arrivo», nessun tasto per lo store. All'uscita si
+    riempiono PLAY e APPLE qui sotto.
+  -->
+  <img src="/img/scala-40-icona.webp" alt="Scala 40" width="96" height="96">
+  <h1 id="titolo">A friend invited you to Scala 40</h1>
+  <div id="conCodice" hidden>
+    <p id="etichetta">The code of the table:</p>
+    <div class="codice" id="codice"></div>
+    <p id="vale">A table stays open for 30 minutes.</p>
+  </div>
+  <p id="senza">This invite link has no valid code. Ask your friend to send it again.</p>
+  <p class="arrivo" id="arrivo">Scala 40 is coming soon to phones.</p>
+  <a class="tasto" id="store" href="#" hidden>Get the game</a>
+  <p id="giaCe" hidden><a id="apri" href="#">Already have the game? Open the table</a></p>
+</main>
+<script>
+  (function () {
+    // Gli indirizzi degli store: vuoti finché il gioco non è uscito.
+    var PLAY = '';
+    var APPLE = '';
+    var T = {
+      en: ['A friend invited you to Scala 40', 'The code of the table:', 'A table stays open for 30 minutes.', 'This invite link has no valid code. Ask your friend to send it again.', 'Scala 40 is coming soon to phones.', 'Get the game', 'Already have the game? Open the table'],
+      it: ['Un amico ti ha invitato a Scala 40', 'Il codice del tavolo:', 'Un tavolo resta aperto 30 minuti.', 'In questo invito manca un codice valido. Chiedi al tuo amico di rimandarlo.', 'Scala 40 arriva presto sul telefono.', 'Scarica il gioco', 'Hai già il gioco? Apri il tavolo'],
+      es: ['Un amigo te ha invitado a Scala 40', 'El código de la mesa:', 'Una mesa queda abierta 30 minutos.', 'Esta invitación no tiene un código válido. Pide a tu amigo que la envíe otra vez.', 'Scala 40 llegará pronto al móvil.', 'Descargar el juego', '¿Ya tienes el juego? Abre la mesa'],
+      pt: ['Um amigo convidou você para Scala 40', 'O código da mesa:', 'A mesa fica aberta por 30 minutos.', 'Este convite não tem um código válido. Peça ao seu amigo para enviar de novo.', 'Scala 40 chega em breve ao celular.', 'Baixar o jogo', 'Já tem o jogo? Abra a mesa'],
+      fr: ['Un ami vous invite à Scala 40', 'Le code de la table :', 'Une table reste ouverte 30 minutes.', 'Cette invitation ne contient pas de code valide. Demandez à votre ami de la renvoyer.', 'Scala 40 arrive bientôt sur mobile.', 'Télécharger le jeu', 'Vous avez déjà le jeu ? Ouvrez la table'],
+      de: ['Ein Freund lädt dich zu Scala 40 ein', 'Der Code des Tisches:', 'Ein Tisch bleibt 30 Minuten offen.', 'Diese Einladung enthält keinen gültigen Code. Bitte deinen Freund, sie noch einmal zu senden.', 'Scala 40 kommt bald aufs Handy.', 'Spiel herunterladen', 'Du hast das Spiel schon? Tisch öffnen']
+    };
+    var lingua = String(navigator.language || 'en').slice(0, 2).toLowerCase();
+    if (!T[lingua]) lingua = 'en';
+    document.documentElement.lang = lingua === 'pt' ? 'pt-BR' : lingua;
+    var id = function (n) { return document.getElementById(n); };
+    ['titolo', 'etichetta', 'vale', 'senza', 'arrivo', 'store', 'apri'].forEach(function (n, i) { id(n).textContent = T[lingua][i]; });
+    // Il codice arriva da fuori: passa solo il formato del server (5 fra A-Z senza I e O, e 2-9).
+    var grezzo = new URLSearchParams(location.search).get('c') || '';
+    var codice = /^[A-HJ-NP-Z2-9]{5}$/i.test(grezzo) ? grezzo.toUpperCase() : '';
+    var ua = navigator.userAgent;
+    var android = /Android/i.test(ua);
+    var ios = /iPhone|iPad|iPod/.test(ua);
+    var store = android ? PLAY : ios ? APPLE : PLAY || APPLE;
+    if (store) { id('arrivo').hidden = true; id('store').href = store; id('store').hidden = false; }
+    if (!codice) return;
+    id('senza').hidden = true;
+    id('codice').textContent = codice;
+    id('conCodice').hidden = false;
+    if (!android && !ios) return;
+    // Su Android l'«intent» senza l'app torna su questa pagina invece di non fare niente.
+    id('apri').href = android
+      ? 'intent://tavolo?c=' + codice + '#Intent;scheme=scalaquaranta;package=com.settegames.scalaquaranta;S.browser_fallback_url=' + encodeURIComponent(location.href) + ';end'
+      : 'scalaquaranta://tavolo?c=' + codice;
+    id('giaCe').hidden = false;
+  })();
+</script>
+</body>
+</html>
